@@ -3,623 +3,384 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>科技政策日报 - 2026年11月28日</title>
+    <title>一站式科技政策日报 - 2026年11月29日</title>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             min-height: 100vh;
             padding: 20px;
-            line-height: 1.6;
         }
-        
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-        
-        .header {
-            background: white;
-            padding: 30px;
-            border-radius: 16px;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
-            margin-bottom: 30px;
-            text-align: center;
-        }
-        
-        .header h1 {
-            color: #333;
-            font-size: 32px;
-            margin-bottom: 10px;
-        }
-        
-        .header .date {
-            color: #666;
-            font-size: 18px;
-        }
-        
-        .region-section {
-            background: white;
-            border-radius: 16px;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
-            margin-bottom: 30px;
-            overflow: hidden;
-        }
-        
-        .region-header {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 20px 30px;
-            font-size: 24px;
-            font-weight: 600;
-        }
-        
-        .policy-list {
-            padding: 20px 30px;
-        }
-        
-        .policy-item {
-            border-bottom: 1px solid #eee;
-            padding: 20px 0;
-        }
-        
-        .policy-item:last-child {
-            border-bottom: none;
-        }
-        
-        .policy-title {
-            color: #333;
-            font-size: 18px;
-            font-weight: 600;
-            margin-bottom: 10px;
-        }
-        
-        .policy-summary {
-            color: #666;
-            font-size: 15px;
-            margin-bottom: 15px;
-            line-height: 1.8;
-        }
-        
-        .policy-actions {
-            display: flex;
-            gap: 10px;
-            flex-wrap: wrap;
-        }
-        
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            padding: 8px 16px;
-            border-radius: 8px;
-            font-size: 14px;
-            text-decoration: none;
-            transition: all 0.3s;
-            cursor: pointer;
-            border: none;
-        }
-        
-        .btn-primary {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-        }
-        
-        .btn-primary:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
-        }
-        
-        .btn-wechat {
-            background: #07c160;
-            color: white;
-        }
-        
-        .btn-wechat:hover {
-            background: #06ad56;
-            transform: translateY(-2px);
-            box-shadow: 0 5px 15px rgba(7, 193, 96, 0.4);
-        }
-        
-        .footer {
-            text-align: center;
-            color: white;
-            padding: 20px;
-            font-size: 14px;
-        }
-        
-        /* Modal styles */
-        .modal {
-            display: none;
-            position: fixed;
-            z-index: 1000;
-            left: 0;
-            top: 0;
-            width: 100%;
-            height: 100%;
-            background-color: rgba(0,0,0,0.5);
-            animation: fadeIn 0.3s;
-        }
-        
-        @keyframes fadeIn {
-            from { opacity: 0; }
-            to { opacity: 1; }
-        }
-        
-        .modal-content {
-            background-color: white;
-            margin: 10% auto;
-            padding: 30px;
-            border-radius: 16px;
-            width: 90%;
-            max-width: 400px;
-            text-align: center;
-            animation: slideDown 0.3s;
-        }
-        
-        @keyframes slideDown {
-            from { transform: translateY(-50px); opacity: 0; }
-            to { transform: translateY(0); opacity: 1; }
-        }
-        
-        .modal-close {
-            color: #aaa;
-            float: right;
-            font-size: 28px;
-            font-weight: bold;
-            cursor: pointer;
-            line-height: 20px;
-        }
-        
-        .modal-close:hover {
-            color: #000;
-        }
-        
-        .qrcode-container {
-            margin: 20px 0;
-            padding: 20px;
-            background: #f5f5f5;
-            border-radius: 12px;
-        }
-        
-        .qrcode-title {
-            font-size: 18px;
-            color: #333;
-            margin-bottom: 15px;
-        }
-        
-        .share-tip {
-            color: #666;
-            font-size: 14px;
-            margin-top: 15px;
-        }
-        
-        @media (max-width: 768px) {
-            .header h1 {
-                font-size: 24px;
-            }
-            
-            .region-header {
-                font-size: 20px;
-            }
-            
-            .policy-title {
-                font-size: 16px;
-            }
-        }
+        .container { max-width: 900px; margin: 0 auto; }
+        .header { text-align: center; padding: 30px 20px; color: #fff; }
+        .header h1 { font-size: 28px; font-weight: 700; margin-bottom: 8px; text-shadow: 0 2px 4px rgba(0,0,0,0.2); }
+        .header .date { font-size: 16px; opacity: 0.9; }
+        .header .subtitle { font-size: 13px; opacity: 0.7; margin-top: 6px; }
+        .stats { display: flex; justify-content: center; gap: 10px; margin: 16px 0; flex-wrap: wrap; }
+        .stat-item { background: rgba(255,255,255,0.2); backdrop-filter: blur(10px); border-radius: 20px; padding: 6px 14px; font-size: 13px; color: #fff; }
+        .region-section { background: #fff; border-radius: 16px; margin-bottom: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+        .region-header { padding: 16px 20px; font-size: 18px; font-weight: 700; color: #fff; display: flex; align-items: center; gap: 10px; }
+        .region-header .count { background: rgba(255,255,255,0.3); border-radius: 12px; padding: 2px 10px; font-size: 13px; font-weight: 500; }
+        .region-hebei .region-header { background: linear-gradient(135deg, #e74c3c, #c0392b); }
+        .region-xiongan .region-header { background: linear-gradient(135deg, #3498db, #2980b9); }
+        .region-xingtai .region-header { background: linear-gradient(135deg, #27ae60, #229954); }
+        .region-handan .region-header { background: linear-gradient(135deg, #e67e22, #d35400); }
+        .region-cangzhou .region-header { background: linear-gradient(135deg, #1abc9c, #16a085); }
+        .region-tianjin .region-header { background: linear-gradient(135deg, #9b59b6, #8e44ad); }
+        .region-suzhou .region-header { background: linear-gradient(135deg, #34495e, #2c3e50); }
+        .policy-list { padding: 8px 0; }
+        .policy-item { padding: 16px 20px; border-bottom: 1px solid #f0f0f0; transition: background 0.2s; }
+        .policy-item:last-child { border-bottom: none; }
+        .policy-item:hover { background: #f8f9ff; }
+        .policy-title { font-size: 15px; font-weight: 600; color: #2c3e50; line-height: 1.6; margin-bottom: 8px; }
+        .policy-summary { font-size: 14px; color: #555; line-height: 1.7; margin-bottom: 12px; }
+        .policy-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+        .tag { background: #eef2ff; color: #4a5ab6; padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: 500; }
+        .policy-actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+        .btn-original { display: inline-flex; align-items: center; gap: 5px; padding: 6px 14px; background: #4a5ab6; color: #fff; border-radius: 8px; font-size: 13px; text-decoration: none; transition: all 0.2s; }
+        .btn-original:hover { background: #3a4a9e; transform: translateY(-1px); }
+        .btn-share { display: inline-flex; align-items: center; gap: 5px; padding: 6px 14px; background: #07c160; color: #fff; border-radius: 8px; font-size: 13px; border: none; cursor: pointer; transition: all 0.2s; }
+        .btn-share:hover { background: #06ad56; transform: translateY(-1px); }
+        .footer { text-align: center; padding: 24px; color: rgba(255,255,255,0.8); font-size: 13px; }
+        .toast { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); background: rgba(0,0,0,0.8); color: #fff; padding: 16px 28px; border-radius: 12px; font-size: 14px; z-index: 9999; display: none; text-align: center; max-width: 300px; }
+        .share-modal { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); z-index: 9998; display: none; justify-content: center; align-items: center; }
+        .share-modal-content { background: #fff; border-radius: 16px; padding: 24px; max-width: 360px; width: 90%; text-align: center; }
+        .share-modal-content h3 { margin-bottom: 16px; color: #333; }
+        .share-modal-content .share-text { background: #f5f5f5; border-radius: 8px; padding: 12px; font-size: 13px; color: #555; text-align: left; margin-bottom: 16px; line-height: 1.6; word-break: break-all; max-height: 150px; overflow-y: auto; }
+        .share-modal-content button { padding: 10px 24px; border-radius: 8px; border: none; font-size: 14px; cursor: pointer; margin: 0 6px; }
+        .btn-copy { background: #07c160; color: #fff; }
+        .btn-close-modal { background: #eee; color: #666; }
+        @media (max-width: 600px) { .header h1 { font-size: 22px; } .policy-title { font-size: 14px; } .policy-summary { font-size: 13px; } }
     </style>
 </head>
 <body>
     <div class="container">
         <div class="header">
-            <h1>📊 科技政策日报</h1>
-            <div class="date">2026年11月28日 星期六</div>
+            <h1>&#x1F4CB; &#x4E00;&#x7AD9;&#x5F0F;&#x79D1;&#x6280;&#x653F;&#x7B56;&#x65E5;&#x62A5;</h1>
+            <div class="date">2026&#x5E74;11&#x6708;29&#x65E5; &#x661F;&#x671F;&#x65E5;</div>
+            <div class="subtitle">&#x805A;&#x7126;&#x6CB3;&#x5317;&middot;&#x96C4;&#x5B89;&middot;&#x90A2;&#x53F0;&middot;&#x90AF;&#x90F8;&middot;&#x6CA7;&#x5DDE;&middot;&#x5929;&#x6D25;&middot;&#x82CF;&#x5DDE; &#x79D1;&#x6280;&#x653F;&#x7B56;&#x52A8;&#x6001;</div>
+            <div class="stats">
+                <span class="stat-item">&#x6CB3;&#x5317; 5&#x6761;</span>
+                <span class="stat-item">&#x96C4;&#x5B89; 3&#x6761;</span>
+                <span class="stat-item">&#x90A2;&#x53F0; 3&#x6761;</span>
+                <span class="stat-item">&#x90AF;&#x90F8; 4&#x6761;</span>
+                <span class="stat-item">&#x6CA7;&#x5DDE; 2&#x6761;</span>
+                <span class="stat-item">&#x5929;&#x6D25; 4&#x6761;</span>
+                <span class="stat-item">&#x82CF;&#x5DDE; 3&#x6761;</span>
+            </div>
         </div>
 
         <!-- 河北省 -->
-        <div class="region-section">
-            <div class="region-header">🏛️ 河北省</div>
+        <div class="region-section region-hebei">
+            <div class="region-header">&#x1F3DB;&#xFE0F; &#x6CB3;&#x5317;&#x7701; <span class="count">5&#x6761;</span></div>
             <div class="policy-list">
                 <div class="policy-item">
-                    <div class="policy-title">河北省国际科技合作基地管理办法印发</div>
-                    <div class="policy-summary">
-                        河北省科学技术厅印发修订后的《河北省国际科技合作基地管理办法》,明确联合研究类、技术转移类、特色类三类基地认定条件和管理规范。办法强调发展"项目—人才—基地"相结合的国际科技创新合作模式,使国合基地成为服务国家外交和河北外事发展、开展国际联合研究、推进国际技术转移转化的重要力量。依托单位须为河北省境内注册的独立法人机构,近3年内无不良信用记录。
-                    </div>
+                    <div class="policy-title">&#x6CB3;&#x5317;&#x7701;&#x7B2C;&#x5341;&#x4E00;&#x6B21;&#x515A;&#x4EE3;&#x4F1A;&#x5F3A;&#x8C03;&#x5168;&#x9762;&#x5B9E;&#x65BD;&#x201C;&#x4EBA;&#x5DE5;&#x667A;&#x80FD;+&#x201D;&#x884C;&#x52A8;</div>
+                    <div class="policy-summary">&#x7701;&#x7B2C;&#x5341;&#x4E00;&#x6B21;&#x515A;&#x4EE3;&#x4F1A;&#x62A5;&#x544A;&#x63D0;&#x51FA;&#xFF0C;&#x5168;&#x9762;&#x5B9E;&#x65BD;&#x201C;&#x4EBA;&#x5DE5;&#x667A;&#x80FD;+&#x201D;&#x884C;&#x52A8;&#xFF0C;&#x63A8;&#x52A8;&#x4EBA;&#x5DE5;&#x667A;&#x80FD;&#x5168;&#x65B9;&#x4F4D;&#x8D4B;&#x80FD;&#x79D1;&#x6280;&#x3001;&#x4EA7;&#x4E1A;&#x3001;&#x6D88;&#x8D39;&#x3001;&#x6C11;&#x751F;&#x3001;&#x6CBB;&#x7406;&#x7B49;&#x91CD;&#x70B9;&#x9886;&#x57DF;&#xFF0C;&#x5927;&#x529B;&#x53D1;&#x5C55;&#x65B0;&#x4E00;&#x4EE3;&#x667A;&#x80FD;&#x5236;&#x9020;&#x3002;&#x4E2D;&#x4FE1;&#x6234;&#x5361;&#x3001;&#x9996;&#x94A2;&#x4EAC;&#x5510;&#x4E24;&#x5BB6;&#x4F01;&#x4E1A;&#x5165;&#x9009;&#x5DE5;&#x4FE1;&#x90E8;&#x9886;&#x822A;&#x7EA7;&#x667A;&#x80FD;&#x5DE5;&#x5382;&#x57F9;&#x80B2;&#x540D;&#x5355;&#x3002;</div>
+                    <div class="policy-tags"><span class="tag">&#x4EBA;&#x5DE5;&#x667A;&#x80FD;+</span><span class="tag">&#x667A;&#x80FD;&#x5236;&#x9020;</span><span class="tag">&#x515A;&#x4EE3;&#x4F1A;</span></div>
                     <div class="policy-actions">
-                        <a href="https://kjt.hebei.gov.cn/hebkjt/xwzx15/tzgg35/sttz15/2026112609033870482/index.html" target="_blank" class="btn btn-primary">📄 查看原文</a>
-                        <button class="btn btn-wechat" onclick="shareToWeChat('河北省国际科技合作基地管理办法印发', 'https://kjt.hebei.gov.cn/hebkjt/xwzx15/tzgg35/sttz15/2026112609033870482/index.html')">📱 分享到微信</button>
+                        <a class="btn-original" href="https://gxt.hebei.gov.cn/hbgyhxxht/xwzx32/snxw40/2026112811331094719/index.html" target="_blank">&#x1F4C4; &#x67E5;&#x770B;&#x539F;&#x6587;</a>
+                        <button class="btn-share" onclick="sharePolicy(&#x27;&#x6CB3;&#x5317;&#x7701;&#x7B2C;&#x5341;&#x4E00;&#x6B21;&#x515A;&#x4EE3;&#x4F1A;&#x5F3A;&#x8C03;&#x5168;&#x9762;&#x5B9E;&#x65BD;&#x201C;&#x4EBA;&#x5DE5;&#x667A;&#x80FD;+&#x201D;&#x884C;&#x52A8;&#x27;&#x2C; &#x27;https://gxt.hebei.gov.cn/hbgyhxxht/xwzx32/snxw40/2026112811331094719/index.html&#x27;)">&#x1F4E4; &#x5206;&#x4EAB;&#x5230;&#x5FAE;&#x4FE1;</button>
                     </div>
                 </div>
-
                 <div class="policy-item">
-                    <div class="policy-title">新修订《河北省科学技术普及条例》通过</div>
-                    <div class="policy-summary">
-                        河北省第十四届人民代表大会常务委员会第二十五次会议修订通过《河北省科学技术普及条例》,共8章65条。新增"科普活动"和"科普资源"两章,强调推动建立京津冀科普资源共建共享机制,强化科普活动交流与人才联合培养。条例明确科普和科技创新同等重要,推动科普全面融入经济、政治、文化、社会、生态文明建设。
-                    </div>
+                    <div class="policy-title">&#x65B0;&#x4FEE;&#x8BA2;&#x300A;&#x6CB3;&#x5317;&#x7701;&#x79D1;&#x5B66;&#x6280;&#x672F;&#x666E;&#x53CA;&#x6761;&#x4F8B;&#x300B;&#x901A;&#x8FC7; &#x4EAC;&#x6D25;&#x5180;&#x79D1;&#x666E;&#x8D44;&#x6E90;&#x5171;&#x5EFA;&#x5171;&#x4EAB;</div>
+                    <div class="policy-summary">&#x65B0;&#x4FEE;&#x8BA2;&#x7684;&#x300A;&#x6CB3;&#x5317;&#x7701;&#x79D1;&#x5B66;&#x6280;&#x672F;&#x666E;&#x53CA;&#x6761;&#x4F8B;&#x300B;&#x901A;&#x8FC7;&#xFF0C;&#x5171;8&#x7AE0;65&#x6761;&#xFF0C;&#x65B0;&#x589E;&#x201C;&#x79D1;&#x666E;&#x6D3B;&#x52A8;&#x201D;&#x548C;&#x201C;&#x79D1;&#x666E;&#x8D44;&#x6E90;&#x201D;&#x4E24;&#x7AE0;&#x3002;&#x660E;&#x786E;&#x5EFA;&#x7ACB;&#x5065;&#x5168;&#x4EAC;&#x6D25;&#x5180;&#x79D1;&#x666E;&#x8D44;&#x6E90;&#x5171;&#x5EFA;&#x5171;&#x4EAB;&#x673A;&#x5236;&#xFF0C;&#x5B8C;&#x5584;&#x7F51;&#x7EDC;&#x79D1;&#x666E;&#x5F15;&#x5BFC;&#x548C;&#x76D1;&#x7763;&#x53CD;&#x9988;&#x673A;&#x5236;&#xFF0C;&#x5C06;&#x79D1;&#x666E;&#x7406;&#x8BBA;&#x7814;&#x7A76;&#x3001;&#x4F5C;&#x54C1;&#x521B;&#x4F5C;&#x3001;&#x6D3B;&#x52A8;&#x6210;&#x6548;&#x7EB3;&#x5165;&#x4E1A;&#x7EE9;&#x8003;&#x6838;&#x548C;&#x804C;&#x79F0;&#x8BC4;&#x8058;&#x3002;</div>
+                    <div class="policy-tags"><span class="tag">&#x79D1;&#x666E;&#x6761;&#x4F8B;</span><span class="tag">&#x4EAC;&#x6D25;&#x5180;&#x534F;&#x540C;</span><span class="tag">&#x4EBA;&#x624D;&#x8BC4;&#x4EF7;</span></div>
                     <div class="policy-actions">
-                        <a href="http://mp.weixin.qq.com/s?__biz=Mzg5MzU5NDU1OA==&mid=2247501917&idx=3&sn=613fd8ebc31b01a9df4a0d61d2265032" target="_blank" class="btn btn-primary">📄 查看原文</a>
-                        <button class="btn btn-wechat" onclick="shareToWeChat('新修订《河北省科学技术普及条例》通过', 'http://mp.weixin.qq.com/s?__biz=Mzg5MzU5NDU1OA==&mid=2247501917&idx=3&sn=613fd8ebc31b01a9df4a0d61d2265032')">📱 分享到微信</button>
+                        <a class="btn-original" href="https://www.hbrd.gov.cn/system/2026/11/27/102248015.shtml" target="_blank">&#x1F4C4; &#x67E5;&#x770B;&#x539F;&#x6587;</a>
+                        <button class="btn-share" onclick="sharePolicy(&#x27;&#x65B0;&#x4FEE;&#x8BA2;&#x300A;&#x6CB3;&#x5317;&#x7701;&#x79D1;&#x5B66;&#x6280;&#x672F;&#x666E;&#x53CA;&#x6761;&#x4F8B;&#x300B;&#x901A;&#x8FC7;&#x27;&#x2C; &#x27;https://www.hbrd.gov.cn/system/2026/11/27/102248015.shtml&#x27;)">&#x1F4E4; &#x5206;&#x4EAB;&#x5230;&#x5FAE;&#x4FE1;</button>
                     </div>
                 </div>
-
                 <div class="policy-item">
-                    <div class="policy-title">2026年第四批4749家科技型中小企业拟入库公示</div>
-                    <div class="policy-summary">
-                        河北省公示2026年第四批拟入库科技型中小企业名单,共4749家企业入选。公示截止时间为12月8日。此次批量入库将进一步扩大河北省科技型中小企业规模,强化企业创新主体地位,推动全省科技创新能力提升。
-                    </div>
+                    <div class="policy-title">6G&#x521B;&#x65B0;&#x53D1;&#x5C55;&#x90E8;&#x7701;&#x534F;&#x540C;&#x8BD5;&#x70B9;&#x5DE5;&#x4F5C;&#x542F;&#x52A8; &#x6CB3;&#x5317;&#x4EE5;&#x7A7A;&#x5929;&#x4FE1;&#x606F;&#x4E3A;&#x7279;&#x8272;</div>
+                    <div class="policy-summary">&#x5728;2026&#x5E74;6G&#x53D1;&#x5C55;&#x5927;&#x4F1A;&#x4E0A;&#xFF0C;&#x5317;&#x4EAC;&#x3001;&#x6CB3;&#x5317;&#x3001;&#x4E0A;&#x6D77;&#x3001;&#x6C5F;&#x82CF;&#x3001;&#x6D59;&#x6C5F;&#x3001;&#x5B89;&#x5FBD;&#x3001;&#x6E56;&#x5317;&#x3001;&#x5E7F;&#x4E1C;&#x5171;&#x540C;&#x542F;&#x52A8;6G&#x521B;&#x65B0;&#x53D1;&#x5C55;&#x90E8;&#x7701;&#x534F;&#x540C;&#x8BD5;&#x70B9;&#x3002;&#x6CB3;&#x5317;&#x4EE5;&#x7A7A;&#x5929;&#x4FE1;&#x606F;&#x548C;&#x536B;&#x661F;&#x4E92;&#x8054;&#x7F51;&#x4E3A;&#x7279;&#x8272;&#x65B9;&#x5411;&#xFF0C;&#x6784;&#x5EFA;&#x201C;&#x4E00;&#x6838;&#x5F15;&#x9886;&#x3001;&#x591A;&#x70B9;&#x8054;&#x52A8;&#x3001;&#x5168;&#x94FE;&#x6761;&#x534F;&#x540C;&#x201D;&#x7684;6G&#x53D1;&#x5C55;&#x683C;&#x5C40;&#xFF0C;&#x63A8;&#x52A8;6G&#x4E0A;&#x4E0B;&#x6E38;&#x4EA7;&#x4E1A;&#x5728;&#x96C4;&#x5B89;&#x96C6;&#x805A;&#x53D1;&#x5C55;&#x3002;</div>
+                    <div class="policy-tags"><span class="tag">6G</span><span class="tag">&#x7A7A;&#x5929;&#x4FE1;&#x606F;</span><span class="tag">&#x90E8;&#x7701;&#x534F;&#x540C;</span></div>
                     <div class="policy-actions">
-                        <button class="btn btn-wechat" onclick="shareToWeChat('2026年第四批4749家科技型中小企业拟入库公示', '')">📱 分享到微信</button>
+                        <a class="btn-original" href="https://czt.hebei.gov.cn/xwdt/zhxw/202611/t20261127_2460410.html" target="_blank">&#x1F4C4; &#x67E5;&#x770B;&#x539F;&#x6587;</a>
+                        <button class="btn-share" onclick="sharePolicy(&#x27;6G&#x521B;&#x65B0;&#x53D1;&#x5C55;&#x90E8;&#x7701;&#x534F;&#x540C;&#x8BD5;&#x70B9;&#x5DE5;&#x4F5C;&#x542F;&#x52A8;&#x27;&#x2C; &#x27;https://czt.hebei.gov.cn/xwdt/zhxw/202611/t20261127_2460410.html&#x27;)">&#x1F4E4; &#x5206;&#x4EAB;&#x5230;&#x5FAE;&#x4FE1;</button>
                     </div>
                 </div>
-
                 <div class="policy-item">
-                    <div class="policy-title">河北18条举措引育人工智能OPC人才</div>
-                    <div class="policy-summary">
-                        河北省出台18条措施支持人工智能OPC(一人公司)人才发展,包括燕赵英才卡服务、20个OPC微专业建设、最高1200元培训补贴、职称评审绿色通道等。政策旨在通过系统化培养和支持,打造适应AI时代需求的新型创业主体,推动超级个体经济发展。
-                    </div>
+                    <div class="policy-title">&#x6CB3;&#x5317;&#x7701;&#x7B2C;&#x5341;&#x4E00;&#x6B21;&#x515A;&#x4EE3;&#x4F1A;&#x805A;&#x7126;&#x201C;&#x4E09;&#x5EA7;&#x57CE;&#x201D;&#x5EFA;&#x8BBE; &#x5F3A;&#x5316;&#x79D1;&#x6280;&#x521B;&#x65B0;&#x7B56;&#x6E90;&#x80FD;&#x529B;</div>
+                    <div class="policy-summary">&#x7701;&#x515A;&#x4EE3;&#x4F1A;&#x90E8;&#x7F72;&#x5EFA;&#x8BBE;&#x71D5;&#x8D75;&#x79D1;&#x6280;&#x57CE;&#x548C;&#x71D5;&#x8D75;&#x533B;&#x5B66;&#x79D1;&#x5B66;&#x57CE;&#x3002;&#x71D5;&#x8D75;&#x79D1;&#x6280;&#x57CE;&#x5C06;&#x5411;&#x5916;&#x62DB;&#x5F15;&#x201C;&#x56FD;&#x5B57;&#x53F7;&#x201D;&#x79D1;&#x7814;&#x5927;&#x9662;&#x5927;&#x6240;&#xFF0C;&#x5411;&#x5185;&#x96C6;&#x805A;&#x7701;&#x5C5E;&#x79D1;&#x7814;&#x9662;&#x6240;&#xFF0C;&#x5E03;&#x5C40;&#x65B0;&#x578B;&#x7814;&#x53D1;&#x673A;&#x6784;&#x548C;&#x9AD8;&#x80FD;&#x7EA7;&#x79D1;&#x7814;&#x5E73;&#x53F0;&#x3002;&#x63A8;&#x8FDB;&#x804C;&#x52A1;&#x79D1;&#x6280;&#x6210;&#x679C;&#x8D4B;&#x6743;&#x548C;&#x8D44;&#x4EA7;&#x5355;&#x5217;&#x7BA1;&#x7406;&#x6539;&#x9769;&#xFF0C;&#x5B9E;&#x884C;&#x201C;&#x5148;&#x8D4B;&#x6743;&#x3001;&#x540E;&#x884C;&#x6743;&#x201D;&#x3002;</div>
+                    <div class="policy-tags"><span class="tag">&#x71D5;&#x8D75;&#x79D1;&#x6280;&#x57CE;</span><span class="tag">&#x6210;&#x679C;&#x8F6C;&#x5316;</span><span class="tag">&#x533B;&#x5B66;&#x79D1;&#x5B66;&#x57CE;</span></div>
                     <div class="policy-actions">
-                        <button class="btn btn-wechat" onclick="shareToWeChat('河北18条举措引育人工智能OPC人才', '')">📱 分享到微信</button>
+                        <a class="btn-original" href="https://heb.hebccw.cn/system/2026/11/28/102248392.shtml" target="_blank">&#x1F4C4; &#x67E5;&#x770B;&#x539F;&#x6587;</a>
+                        <button class="btn-share" onclick="sharePolicy(&#x27;&#x6CB3;&#x5317;&#x7701;&#x7B2C;&#x5341;&#x4E00;&#x6B21;&#x515A;&#x4EE3;&#x4F1A;&#x805A;&#x7126;&#x201C;&#x4E09;&#x5EA7;&#x57CE;&#x201D;&#x5EFA;&#x8BBE;&#x27;&#x2C; &#x27;https://heb.hebccw.cn/system/2026/11/28/102248392.shtml&#x27;)">&#x1F4E4; &#x5206;&#x4EAB;&#x5230;&#x5FAE;&#x4FE1;</button>
                     </div>
                 </div>
-
                 <div class="policy-item">
-                    <div class="policy-title">河北省第十一次党代会强调全面实施"人工智能+"行动</div>
-                    <div class="policy-summary">
-                        中国共产党河北省第十一次代表大会强调,要因地制宜发展新质生产力,全面实施"人工智能+"行动,推动实体经济和数字经济深度融合。报告提出加快组建人工智能新型研发机构,支持雄安新区建设国家人工智能产业创新应用先导区,强化算力、算法、数据等高效供给,打造在全国有影响力的OPC社区。
-                    </div>
+                    <div class="policy-title">&#x5B9E;&#x65BD;&#x201C;&#x4E24;&#x5927;&#x884C;&#x52A8;&#x201D; &#x56E0;&#x5730;&#x5236;&#x5B9C;&#x53D1;&#x5C55;&#x65B0;&#x8D28;&#x751F;&#x4EA7;&#x529B;</div>
+                    <div class="policy-summary">&#x6CB3;&#x5317;&#x7701;&#x5DE5;&#x4FE1;&#x5385;&#x63A8;&#x8FDB;&#x4EA7;&#x4E1A;&#x8F6C;&#x578B;&#x5347;&#x7EA7;&#x548C;&#x8D28;&#x91CF;&#x5F3A;&#x7701;&#x5EFA;&#x8BBE;&#x3002;&#x9F13;&#x52B1;&#x4F01;&#x4E1A;&#x56F4;&#x7ED5;&#x65B0;&#x52A8;&#x80FD;&#x3001;&#x65B0;&#x6280;&#x672F;&#x3001;&#x65B0;&#x4EA7;&#x54C1;&#x52A0;&#x5927;&#x6295;&#x5165;&#xFF0C;&#x4EA7;&#x51FA;&#x539F;&#x521B;&#x6027;&#x3001;&#x98A0;&#x8986;&#x6027;&#x79D1;&#x6280;&#x521B;&#x65B0;&#x6210;&#x679C;&#x3002;&#x6E05;&#x6CB3;&#x7F8A;&#x7ED2;&#x83B7;&#x8BC4;&#x4E2D;&#x56FD;&#x6D88;&#x8D39;&#x540D;&#x54C1;&#x533A;&#x57DF;&#x54C1;&#x724C;&#xFF0C;&#x5C06;&#x7740;&#x529B;&#x6253;&#x9020;&#x7EC6;&#x5206;&#x9886;&#x57DF;&#x4EA7;&#x4E1A;IP&#x3002;&#x52A0;&#x5FEB;&#x5EFA;&#x8BBE;&#x8D28;&#x91CF;&#x5F3A;&#x7701;&#xFF0C;&#x6DF1;&#x5165;&#x63A8;&#x8FDB;&#x8D28;&#x91CF;&#x5F3A;&#x4F01;&#x3001;&#x8D28;&#x91CF;&#x5F3A;&#x94FE;&#x3001;&#x8D28;&#x91CF;&#x5F3A;&#x53BF;&#x3002;</div>
+                    <div class="policy-tags"><span class="tag">&#x65B0;&#x8D28;&#x751F;&#x4EA7;&#x529B;</span><span class="tag">&#x8D28;&#x91CF;&#x5F3A;&#x7701;</span><span class="tag">&#x4EA7;&#x4E1A;&#x96C6;&#x7FA4;</span></div>
                     <div class="policy-actions">
-                        <a href="https://kjt.hebei.gov.cn/hebkjt/xwzx15/ssyw/szyw71/2026112709394811757/index.html" target="_blank" class="btn btn-primary">📄 查看原文</a>
-                        <button class="btn btn-wechat" onclick="shareToWeChat('河北省第十一次党代会强调全面实施"人工智能+"行动', 'https://kjt.hebei.gov.cn/hebkjt/xwzx15/ssyw/szyw71/2026112709394811757/index.html')">📱 分享到微信</button>
+                        <a class="btn-original" href="https://gxt.hebei.gov.cn/hbgyhxxht/xwzx32/snxw40/2026112811331094719/index.html" target="_blank">&#x1F4C4; &#x67E5;&#x770B;&#x539F;&#x6587;</a>
+                        <button class="btn-share" onclick="sharePolicy(&#x27;&#x5B9E;&#x65BD;&#x201C;&#x4E24;&#x5927;&#x884C;&#x52A8;&#x201D; &#x56E0;&#x5730;&#x5236;&#x5B9C;&#x53D1;&#x5C55;&#x65B0;&#x8D28;&#x751F;&#x4EA7;&#x529B;&#x27;&#x2C; &#x27;https://gxt.hebei.gov.cn/hbgyhxxht/xwzx32/snxw40/2026112811331094719/index.html&#x27;)">&#x1F4E4; &#x5206;&#x4EAB;&#x5230;&#x5FAE;&#x4FE1;</button>
                     </div>
                 </div>
             </div>
         </div>
 
         <!-- 雄安新区 -->
-        <div class="region-section">
-            <div class="region-header">🏗️ 雄安新区</div>
+        <div class="region-section region-xiongan">
+            <div class="region-header">&#x1F3D7;&#xFE0F; &#x96C4;&#x5B89;&#x65B0;&#x533A; <span class="count">3&#x6761;</span></div>
             <div class="policy-list">
                 <div class="policy-item">
-                    <div class="policy-title">雄安高新区OPC科创社区正式揭牌</div>
-                    <div class="policy-summary">
-                        11月25日,由雄安高新区管委会与雄安新区中关村科技园联合打造的"雄安高新区OPC科创社区"正式揭牌,首批11家OPC企业集中落地。社区秉持"楼上安居、楼下创业"理念,推行"三零"起步模式(零营收门槛、零入驻等待、零能力设限),优先聚焦技术驱动型、产业嵌入型、内容创意型三大方向。依托中关村科技园产业积累,实现东西东区"无感"联动,让初创团队"带着订单"起航。
-                    </div>
+                    <div class="policy-title">&#x96C4;&#x5B89;&#x9AD8;&#x65B0;&#x533A;OPC&#x79D1;&#x521B;&#x793E;&#x533A;&#x6B63;&#x5F0F;&#x63ED;&#x724C; &#x9996;&#x6279;11&#x5BB6;&#x4F01;&#x4E1A;&#x5165;&#x9A7B;</div>
+                    <div class="policy-summary">&#x7531;&#x96C4;&#x5B89;&#x9AD8;&#x65B0;&#x533A;&#x7BA1;&#x59D4;&#x4F1A;&#x4E0E;&#x4E2D;&#x5173;&#x6751;&#x79D1;&#x6280;&#x56ED;&#x8054;&#x5408;&#x6253;&#x9020;&#x7684;OPC&#x79D1;&#x521B;&#x793E;&#x533A;&#x6B63;&#x5F0F;&#x63ED;&#x724C;&#xFF0C;&#x9996;&#x6279;11&#x5BB6;OPC&#x4F01;&#x4E1A;&#x5165;&#x9A7B;&#x3002;&#x793E;&#x533A;&#x9762;&#x79EF;&#x7EA6;2000&#x5E73;&#x65B9;&#x7C73;&#xFF0C;&#x63A8;&#x884C;&#x201C;&#x4E09;&#x96F6;&#x201D;&#x7406;&#x5FF5;&#xFF08;&#x96F6;&#x8425;&#x6536;&#x95E8;&#x69DB;&#x3001;&#x96F6;&#x5165;&#x9A7B;&#x7B49;&#x5F85;&#x3001;&#x96F6;&#x80FD;&#x529B;&#x8BBE;&#x9650;&#xFF09;&#xFF0C;&#x5B9E;&#x73B0;&#x201C;&#x697C;&#x4E0A;&#x5B89;&#x5C45;&#x3001;&#x697C;&#x4E0B;&#x521B;&#x4E1A;&#x201D;&#x3002;&#x4F9D;&#x6258;&#x4E2D;&#x5173;&#x6751;&#x79D1;&#x6280;&#x56ED;&#x4EA7;&#x4E1A;&#x5E95;&#x5EA7;&#xFF0C;&#x5B9E;&#x73B0;&#x4E1C;&#x897F;&#x53CC;&#x533A;&#x201C;&#x65E0;&#x611F;&#x201D;&#x8054;&#x52A8;&#xFF0C;&#x8BA9;&#x521D;&#x521B;&#x56E2;&#x961F;&#x201C;&#x5E26;&#x7740;&#x8BA2;&#x5355;&#x201D;&#x8D77;&#x822A;&#x3002;</div>
+                    <div class="policy-tags"><span class="tag">OPC&#x793E;&#x533A;</span><span class="tag">&#x4E09;&#x96F6;&#x7406;&#x5FF5;</span><span class="tag">&#x4E2D;&#x5173;&#x6751;</span></div>
                     <div class="policy-actions">
-                        <a href="https://www.bjnews.com.cn/detail/1795622239019165.html" target="_blank" class="btn btn-primary">📄 查看原文</a>
-                        <button class="btn btn-wechat" onclick="shareToWeChat('雄安高新区OPC科创社区正式揭牌', 'https://www.bjnews.com.cn/detail/1795622239019165.html')">📱 分享到微信</button>
+                        <a class="btn-original" href="https://hbxw.hebnews.cn/news/646062.html" target="_blank">&#x1F4C4; &#x67E5;&#x770B;&#x539F;&#x6587;</a>
+                        <button class="btn-share" onclick="sharePolicy(&#x27;&#x96C4;&#x5B89;&#x9AD8;&#x65B0;&#x533A;OPC&#x79D1;&#x521B;&#x793E;&#x533A;&#x6B63;&#x5F0F;&#x63ED;&#x724C; &#x9996;&#x6279;11&#x5BB6;&#x4F01;&#x4E1A;&#x5165;&#x9A7B;&#x27;&#x2C; &#x27;https://hbxw.hebnews.cn/news/646062.html&#x27;)">&#x1F4E4; &#x5206;&#x4EAB;&#x5230;&#x5FAE;&#x4FE1;</button>
                     </div>
                 </div>
-
                 <div class="policy-item">
-                    <div class="policy-title">雄安新区着力打造OPC发展高地</div>
-                    <div class="policy-summary">
-                        雄安新区充分发挥疏解央企引领带动作用,将400多家央企的大订单"切碎"分给OPC创业者,提供真实商业场景和订单支持。推出创业人才贷最高1000万元,按需弹性算力支持,构建覆盖多业态的雄安城市大模型。目前已认定4个OPC生态社区,全省形成"1+N"政策体系。
-                    </div>
+                    <div class="policy-title">&#x7F57;&#x6587;&#x53C2;&#x52A0;&#x96C4;&#x5B89;&#x533A;&#x4EE3;&#x8868;&#x56E2;&#x8BA8;&#x8BBA; &#x5F3A;&#x8C03;&#x79EF;&#x6781;&#x6253;&#x9020;OPC&#x53D1;&#x5C55;&#x9AD8;&#x5730;</div>
+                    <div class="policy-summary">&#x7F57;&#x6587;&#x5728;&#x53C2;&#x52A0;&#x96C4;&#x5B89;&#x533A;&#x4EE3;&#x8868;&#x56E2;&#x8BA8;&#x8BBA;&#x7701;&#x7B2C;&#x5341;&#x4E00;&#x6B21;&#x515A;&#x4EE3;&#x4F1A;&#x62A5;&#x544A;&#x65F6;&#x5F3A;&#x8C03;&#xFF0C;&#x8981;&#x52A0;&#x5FEB;&#x5EFA;&#x8BBE;&#x7ECF;&#x6D4E;&#x5F3A;&#x533A;&#x3001;&#x79D1;&#x6280;&#x5F3A;&#x533A;&#x3001;&#x4EBA;&#x624D;&#x5F3A;&#x533A;&#x3002;&#x56E0;&#x5730;&#x5236;&#x5B9C;&#x53D1;&#x5C55;&#x65B0;&#x8D28;&#x751F;&#x4EA7;&#x529B;&#xFF0C;&#x63A8;&#x52A8;&#x79D1;&#x6280;&#x521B;&#x65B0;&#x548C;&#x4EA7;&#x4E1A;&#x521B;&#x65B0;&#x6DF1;&#x5EA6;&#x878D;&#x5408;&#xFF0C;&#x57F9;&#x80B2;&#x58EE;&#x5927;&#x65B0;&#x5174;&#x4EA7;&#x4E1A;&#x548C;&#x672A;&#x6765;&#x4EA7;&#x4E1A;&#xFF0C;&#x5927;&#x529B;&#x53D1;&#x5C55;&#x603B;&#x90E8;&#x7ECF;&#x6D4E;&#xFF0C;&#x79EF;&#x6781;&#x6253;&#x9020;OPC&#x53D1;&#x5C55;&#x9AD8;&#x5730;&#xFF0C;&#x52A0;&#x5F3A;&#x5317;&#x4EAC;(&#x4EAC;&#x6D25;&#x5180;)&#x56FD;&#x9645;&#x79D1;&#x6280;&#x521B;&#x65B0;&#x4E2D;&#x5FC3;&#x652F;&#x70B9;&#x5EFA;&#x8BBE;&#x3002;</div>
+                    <div class="policy-tags"><span class="tag">OPC&#x9AD8;&#x5730;</span><span class="tag">&#x603B;&#x90E8;&#x7ECF;&#x6D4E;</span><span class="tag">&#x515A;&#x4EE3;&#x4F1A;</span></div>
                     <div class="policy-actions">
-                        <button class="btn btn-wechat" onclick="shareToWeChat('雄安新区着力打造OPC发展高地', '')">📱 分享到微信</button>
+                        <a class="btn-original" href="https://www.xiongan.gov.cn/20261128/ca18a120fd684b5db01563610c68380e/c.html" target="_blank">&#x1F4C4; &#x67E5;&#x770B;&#x539F;&#x6587;</a>
+                        <button class="btn-share" onclick="sharePolicy(&#x27;&#x7F57;&#x6587;&#x53C2;&#x52A0;&#x96C4;&#x5B89;&#x4EE3;&#x8868;&#x56E2;&#x8BA8;&#x8BBA; &#x5F3A;&#x8C03;&#x6253;&#x9020;OPC&#x53D1;&#x5C55;&#x9AD8;&#x5730;&#x27;&#x2C; &#x27;https://www.xiongan.gov.cn/20261128/ca18a120fd684b5db01563610c68380e/c.html&#x27;)">&#x1F4E4; &#x5206;&#x4EAB;&#x5230;&#x5FAE;&#x4FE1;</button>
                     </div>
                 </div>
-
                 <div class="policy-item">
-                    <div class="policy-title">雄安OPC全链条扶持政策持续完善</div>
-                    <div class="policy-summary">
-                        雄安新区已建成23个OPC社区,吸引400+企业入驻,提供3年免费空间、6个月免费算力、每年算力券100万元等全方位支持。社区撮合OPC接单,实现从注册、财税、法务到订单对接的全链条服务,打造AI时代超级个体创业新生态。
-                    </div>
+                    <div class="policy-title">&#x77F3;&#x5BB6;&#x5E84;&#x96C4;&#x5B89;&#x7EB3;&#x5165;&#x79D1;&#x6280;&#x521B;&#x65B0;&#x8D37;&#x6B3E;&#x652F;&#x6301;&#x8BD5;&#x70B9; &#x4EAC;&#x6D25;&#x536B;&#x661F;AIT&#x4E2D;&#x5FC3;&#x6295;&#x8FD0;</div>
+                    <div class="policy-summary">&#x77F3;&#x5BB6;&#x5E84;&#x3001;&#x96C4;&#x5B89;&#x7EB3;&#x5165;&#x79D1;&#x6280;&#x521B;&#x65B0;&#x8D37;&#x6B3E;&#x652F;&#x6301;&#x8BD5;&#x70B9;&#xFF0C;&#x7814;&#x53D1;&#x6295;&#x5165;&#x5F3A;&#x5EA6;10%&#x4EE5;&#x4E0A;&#x3001;&#x7814;&#x53D1;&#x8D39;&#x7528;100&#x4E07;&#x5143;&#x4EE5;&#x4E0A;&#x7684;&#x6C11;&#x8425;&#x4E2D;&#x5C0F;&#x4F01;&#x4E1A;&#x53EF;&#x4E89;&#x53D6;&#x4FE1;&#x8D37;&#x548C;&#x8D34;&#x606F;&#x652F;&#x6301;&#x3002;&#x4EAC;&#x6D25;&#x5180;&#x9996;&#x4E2A;&#x536B;&#x661F;AIT&#x5171;&#x4EAB;&#x4E2D;&#x5FC3;&#x2014;&#x2014;&#x96C4;&#x5B89;&#x536B;&#x661F;AIT&#x4E2D;&#x5FC3;&#x6B63;&#x5F0F;&#x6295;&#x5165;&#x8FD0;&#x884C;&#xFF0C;&#x53EF;&#x4E3A;&#x5546;&#x4E1A;&#x822A;&#x5929;&#x4F01;&#x4E1A;&#x63D0;&#x4F9B;&#x4ECE;&#x536B;&#x661F;&#x7814;&#x53D1;&#x8BD5;&#x5236;&#x5230;&#x53D1;&#x5C04;&#x524D;&#x6D4B;&#x8BD5;&#x7684;&#x4E00;&#x7AD9;&#x5F0F;&#x6280;&#x672F;&#x670D;&#x52A1;&#x3002;</div>
+                    <div class="policy-tags"><span class="tag">&#x79D1;&#x6280;&#x521B;&#x65B0;&#x8D37;&#x6B3E;</span><span class="tag">&#x536B;&#x661F;AIT</span><span class="tag">&#x7814;&#x53D1;&#x8D34;&#x606F;</span></div>
                     <div class="policy-actions">
-                        <button class="btn btn-wechat" onclick="shareToWeChat('雄安OPC全链条扶持政策持续完善', '')">📱 分享到微信</button>
+                        <a class="btn-original" href="https://news.qq.com/rain/a/20261128A04NV500" target="_blank">&#x1F4C4; &#x67E5;&#x770B;&#x539F;&#x6587;</a>
+                        <button class="btn-share" onclick="sharePolicy(&#x27;&#x77F3;&#x5BB6;&#x5E84;&#x96C4;&#x5B89;&#x7EB3;&#x5165;&#x79D1;&#x6280;&#x521B;&#x65B0;&#x8D37;&#x6B3E;&#x652F;&#x6301;&#x8BD5;&#x70B9;&#x27;&#x2C; &#x27;https://news.qq.com/rain/a/20261128A04NV500&#x27;)">&#x1F4E4; &#x5206;&#x4EAB;&#x5230;&#x5FAE;&#x4FE1;</button>
                     </div>
                 </div>
             </div>
         </div>
 
         <!-- 邢台市 -->
-        <div class="region-section">
-            <div class="region-header">🏭 邢台市</div>
+        <div class="region-section region-xingtai">
+            <div class="region-header">&#x1F33E; &#x90A2;&#x53F0;&#x5E02; <span class="count">3&#x6761;</span></div>
             <div class="policy-list">
                 <div class="policy-item">
-                    <div class="policy-title">工信部公布2026年中小企业高质量发展典型案例</div>
-                    <div class="policy-summary">
-                        沙河玻璃产业集群大中小企业融通创新典型案例入选工信部2026年中小企业高质量发展典型案例名单。该集群以"平台赋能降成本,链群协同促创新"为方向,推动龙头企业开放资源、科研平台开放设备、产业链开放应用场景,构建"龙头引领、平台赋能、产学研联动、产融对接、场景共建"融通创新生态。
-                    </div>
+                    <div class="policy-title">&#x9996;&#x5C4A;&#x4EAC;&#x6D25;&#x5180;&#x4E13;&#x5229;&#x8F6C;&#x5316;&#x8FD0;&#x7528;&#x4F18;&#x79C0;&#x6848;&#x4F8B;&#x516C;&#x5E03; &#x90A2;&#x53F0;&#x5229;&#x6C5F;&#x751F;&#x7269;&#x5165;&#x9009;</div>
+                    <div class="policy-summary">&#x7531;&#x6CB3;&#x5317;&#x7701;&#x3001;&#x5317;&#x4EAC;&#x5E02;&#x3001;&#x5929;&#x6D25;&#x5E02;&#x77E5;&#x8BC6;&#x4EA7;&#x6743;&#x5C40;&#x8054;&#x5408;&#x7EC4;&#x7EC7;&#x7684;&#x201C;&#x9996;&#x5C4A;&#x4EAC;&#x6D25;&#x5180;&#x4E13;&#x5229;&#x8F6C;&#x5316;&#x8FD0;&#x7528;&#x4F18;&#x79C0;&#x6848;&#x4F8B;&#x201D;&#x8BC4;&#x9009;&#x7ED3;&#x679C;&#x63ED;&#x6653;&#xFF0C;&#x5A01;&#x53BF;&#x6CB3;&#x5317;&#x5229;&#x6C5F;&#x751F;&#x7269;&#x79D1;&#x6280;&#x6709;&#x9650;&#x516C;&#x53F8;&#x8054;&#x5408;&#x5357;&#x5F00;&#x5927;&#x5B66;&#x5171;&#x540C;&#x7814;&#x53D1;&#x7684;&#x533B;&#x7528;&#x5438;&#x9644;&#x6811;&#x8102;&#x6848;&#x4F8B;&#x5165;&#x9009;&#x3002;&#x56F4;&#x7ED5;&#x6838;&#x5FC3;&#x5236;&#x5907;&#x5DE5;&#x827A;&#x5E03;&#x5C40;&#x53D1;&#x660E;&#x4E13;&#x5229;9&#x9879;&#xFF0C;&#x4EA7;&#x54C1;&#x6210;&#x672C;&#x964D;&#x4F4E;40%&#xFF0C;&#x8FDC;&#x9500;&#x5168;&#x7403;20&#x591A;&#x4E2A;&#x56FD;&#x5BB6;&#x548C;&#x5730;&#x533A;&#x3002;</div>
+                    <div class="policy-tags"><span class="tag">&#x4E13;&#x5229;&#x8F6C;&#x5316;</span><span class="tag">&#x4EAC;&#x6D25;&#x5180;&#x534F;&#x540C;</span><span class="tag">&#x56FD;&#x4EA7;&#x66FF;&#x4EE3;</span></div>
                     <div class="policy-actions">
-                        <a href="https://www.xingtai.gov.cn/ywdt/jrxt/xtyw/202611/t20261126_737908.html" target="_blank" class="btn btn-primary">📄 查看原文</a>
-                        <button class="btn btn-wechat" onclick="shareToWeChat('工信部公布2026年中小企业高质量发展典型案例', 'https://www.xingtai.gov.cn/ywdt/jrxt/xtyw/202611/t20261126_737908.html')">📱 分享到微信</button>
+                        <a class="btn-original" href="https://xingtai.gov.cn/ywdt/jrxt/xtyw/202611/t20261127_737952.html" target="_blank">&#x1F4C4; &#x67E5;&#x770B;&#x539F;&#x6587;</a>
+                        <button class="btn-share" onclick="sharePolicy(&#x27;&#x9996;&#x5C4A;&#x4EAC;&#x6D25;&#x5180;&#x4E13;&#x5229;&#x8F6C;&#x5316;&#x8FD0;&#x7528;&#x4F18;&#x79C0;&#x6848;&#x4F8B;&#x516C;&#x5E03; &#x90A2;&#x53F0;&#x5229;&#x6C5F;&#x751F;&#x7269;&#x5165;&#x9009;&#x27;&#x2C; &#x27;https://xingtai.gov.cn/ywdt/jrxt/xtyw/202611/t20261127_737952.html&#x27;)">&#x1F4E4; &#x5206;&#x4EAB;&#x5230;&#x5FAE;&#x4FE1;</button>
                     </div>
                 </div>
-
                 <div class="policy-item">
-                    <div class="policy-title">首届京津冀专利转化运用优秀案例公布</div>
-                    <div class="policy-summary">
-                        邢台市利江生物医用吸附树脂案例入选首届京津冀专利转化运用优秀案例。该案例由威县河北利江生物科技有限公司联合南开大学共同研发,围绕医用离子交换树脂核心制备工艺布局发明专利9项,产品生产成本降低40%,远销全球20多个国家和地区,成功搭建"天津科研支撑、河北产业承接、市场化全球推广"的京津冀专利成果转化高效通道。
-                    </div>
+                    <div class="policy-title">&#x4FE1;&#x90FD;&#x533A;&#x5F00;&#x5C55;&#x201C;AI&#x5E94;&#x7528;&#x8FDB;&#x4F01;&#x4E1A;&#x201D;&#x4E13;&#x9898;&#x57F9;&#x8BAD; &#x4EE5;&#x6570;&#x5B57;&#x8D4B;&#x80FD;&#x52A9;&#x529B;&#x4EA7;&#x4E1A;&#x63D0;&#x8D28;&#x8F6C;&#x578B;</div>
+                    <div class="policy-summary">&#x4FE1;&#x90FD;&#x533A;&#x4F9D;&#x6258;OPC&#x6A21;&#x5F0F;&#x3001;GEO&#x4F18;&#x5316;&#x5148;&#x8FDB;&#x6280;&#x672F;&#x8DEF;&#x5F84;&#xFF0C;&#x5F00;&#x5C55;&#x201C;AI&#x5E94;&#x7528;&#x8FDB;&#x4F01;&#x4E1A;&#x201D;&#x767E;&#x573A;&#x57F9;&#x8BAD;&#x516C;&#x76CA;&#x6D3B;&#x52A8;&#x7B2C;&#x4E09;&#x573A;&#x3002;&#x805A;&#x7126;&#x65B0;&#x80FD;&#x6E90;&#x3001;&#x65B0;&#x6750;&#x6599;&#x4E24;&#x5927;&#x91CD;&#x70B9;&#x4EA7;&#x4E1A;&#x8D5B;&#x9053;&#xFF0C;&#x56F4;&#x7ED5;AI&#x667A;&#x80FD;&#x4F53;&#x7CBE;&#x51C6;&#x83B7;&#x5BA2;&#x3001;&#x7ECF;&#x8425;&#x6A21;&#x5F0F;&#x9769;&#x65B0;&#x7B49;&#x573A;&#x666F;&#x8FDB;&#x884C;&#x57F9;&#x8BAD;&#xFF0C;&#x5E2E;&#x52A9;&#x4F01;&#x4E1A;&#x7834;&#x89E3;&#x83B7;&#x5BA2;&#x96BE;&#x3001;&#x6548;&#x7387;&#x4F4E;&#x3001;&#x8F6C;&#x578B;&#x6162;&#x3001;&#x6210;&#x672C;&#x9AD8;&#x7B49;&#x75DB;&#x70B9;&#x3002;</div>
+                    <div class="policy-tags"><span class="tag">AI&#x8D4B;&#x80FD;</span><span class="tag">OPC&#x6A21;&#x5F0F;</span><span class="tag">&#x4F01;&#x4E1A;&#x57F9;&#x8BAD;</span></div>
                     <div class="policy-actions">
-                        <a href="https://www.xingtai.gov.cn/ywdt/jrxt/xtyw/202611/t20261127_737952.html" target="_blank" class="btn btn-primary">📄 查看原文</a>
-                        <button class="btn btn-wechat" onclick="shareToWeChat('首届京津冀专利转化运用优秀案例公布', 'https://www.xingtai.gov.cn/ywdt/jrxt/xtyw/202611/t20261127_737952.html')">📱 分享到微信</button>
+                        <a class="btn-original" href="https://finance.sina.com.cn/wm/2026-11-27/doc-inkaeneh5523272.shtml" target="_blank">&#x1F4C4; &#x67E5;&#x770B;&#x539F;&#x6587;</a>
+                        <button class="btn-share" onclick="sharePolicy(&#x27;&#x4FE1;&#x90FD;&#x533A;&#x5F00;&#x5C55;&#x201C;AI&#x5E94;&#x7528;&#x8FDB;&#x4F01;&#x4E1A;&#x201D;&#x4E13;&#x9898;&#x57F9;&#x8BAD;&#x27;&#x2C; &#x27;https://finance.sina.com.cn/wm/2026-11-27/doc-inkaeneh5523272.shtml&#x27;)">&#x1F4E4; &#x5206;&#x4EAB;&#x5230;&#x5FAE;&#x4FE1;</button>
                     </div>
                 </div>
-
                 <div class="policy-item">
-                    <div class="policy-title">邢台车间"智变"推动传统产业转型升级</div>
-                    <div class="policy-summary">
-                        邢台德玉泉乳业实现养殖、加工、包装全链条智能化、精细化、数字化管理,通过大数据智能分析科学优化养殖方案。德龙机械轧辊有限公司通过数字化定制,产品远销20多个国家。信都区持续推进数字转型,健全完善企业数字化培育、服务、保障机制,助力企业降本提质、转型升级。
-                    </div>
+                    <div class="policy-title">&#x90A2;&#x53F0;&#x5E02;&#x653F;&#x534F;&#x59D4;&#x5458;&#x4F1A;&#x5F3A;&#x5316;&#x521B;&#x65B0;&#x9A71;&#x52A8; &#x6FC0;&#x53D1;&#x53BF;&#x57DF;&#x7279;&#x8272;&#x4EA7;&#x4E1A;&#x53D1;&#x5C55;&#x6D3B;&#x529B;</div>
+                    <div class="policy-summary">&#x90A2;&#x53F0;&#x5E02;&#x653F;&#x534F;&#x59D4;&#x5458;&#x4F1A;&#x53D1;&#x8A00;&#x63D0;&#x51FA;&#x56DB;&#x5927;&#x5BF9;&#x7B56;&#xFF1A;&#x4E00;&#x662F;&#x63A8;&#x52A8;&#x521B;&#x65B0;&#x5E73;&#x53F0;&#x5B9E;&#x8D28;&#x8FD0;&#x8425;&#xFF0C;&#x9762;&#x5411;&#x4E2D;&#x5C0F;&#x5FAE;&#x4F01;&#x4E1A;&#x5F00;&#x653E;&#x8BBE;&#x65BD;&#xFF1B;&#x4E8C;&#x662F;&#x6DF1;&#x5316;&#x653F;&#x6821;&#x4F01;&#x5E38;&#x6001;&#x5408;&#x4F5C;&#xFF0C;&#x4F9D;&#x6258;&#x79D1;&#x6280;&#x7279;&#x6D3E;&#x5458;&#x5236;&#x5EA6;&#x6253;&#x901A;&#x6210;&#x679C;&#x8F6C;&#x5316;&#x901A;&#x9053;&#xFF1B;&#x4E09;&#x662F;&#x5F00;&#x5C55;&#x6570;&#x5B57;&#x80FD;&#x529B;&#x57F9;&#x8BAD;&#xFF0C;&#x5728;&#x5B81;&#x664B;&#x7EBF;&#x7F06;&#x3001;&#x4E34;&#x897F;&#x8F74;&#x627F;&#x96C6;&#x7FA4;&#x8BD5;&#x70B9;OPC&#x521B;&#x4E1A;&#xFF1B;&#x56DB;&#x662F;&#x5F3A;&#x5316;&#x4E2D;&#x5C0F;&#x4F01;&#x4E1A;&#x57F9;&#x80B2;&#xFF0C;&#x63A8;&#x52A8;&#x4ECE;&#x201C;&#x6570;&#x91CF;&#x589E;&#x957F;&#x201D;&#x8FC8;&#x5411;&#x201C;&#x8D28;&#x91CF;&#x8DC3;&#x5347;&#x201D;&#x3002;</div>
+                    <div class="policy-tags"><span class="tag">&#x521B;&#x65B0;&#x9A71;&#x52A8;</span><span class="tag">&#x4EA7;&#x4E1A;&#x96C6;&#x7FA4;</span><span class="tag">OPC&#x8BD5;&#x70B9;</span></div>
                     <div class="policy-actions">
-                        <a href="https://news.qq.com/rain/a/20261126A0DTO700" target="_blank" class="btn btn-primary">📄 查看原文</a>
-                        <button class="btn btn-wechat" onclick="shareToWeChat('邢台车间"智变"推动传统产业转型升级', 'https://news.qq.com/rain/a/20261126A0DTO700')">📱 分享到微信</button>
-                    </div>
-                </div>
-
-                <div class="policy-item">
-                    <div class="policy-title">邢台经开区培育OPC新业态赋能冀货出海</div>
-                    <div class="policy-summary">
-                        邢台经开区打造跨境OPC社区,推行工位集群注册模式,实现当天办营业执照。大迈出海签约耀讯储能等项目,助力"邢台制造"走向世界。通过OPC+产业集群新模式,直连44个县域特色产业集群,为传统产业升级注入新动能。
-                    </div>
-                    <div class="policy-actions">
-                        <button class="btn btn-wechat" onclick="shareToWeChat('邢台经开区培育OPC新业态赋能冀货出海', '')">📱 分享到微信</button>
+                        <a class="btn-original" href="http://mp.weixin.qq.com/s?__biz=MzkzMTMwMTgzOQ==&mid=2247494497&idx=2&sn=df530654c3c7ae3c825762f69f7cb3b5" target="_blank">&#x1F4C4; &#x67E5;&#x770B;&#x539F;&#x6587;</a>
+                        <button class="btn-share" onclick="sharePolicy(&#x27;&#x90A2;&#x53F0;&#x5E02;&#x653F;&#x534F;&#x59D4;&#x5458;&#x4F1A;&#x5F3A;&#x5316;&#x521B;&#x65B0;&#x9A71;&#x52A8; &#x6FC0;&#x53D1;&#x53BF;&#x57DF;&#x7279;&#x8272;&#x4EA7;&#x4E1A;&#x53D1;&#x5C55;&#x6D3B;&#x529B;&#x27;&#x2C; &#x27;http://mp.weixin.qq.com/s?__biz=MzkzMTMwMTgzOQ==&mid=2247494497&idx=2&sn=df530654c3c7ae3c825762f69f7cb3b5&#x27;)">&#x1F4E4; &#x5206;&#x4EAB;&#x5230;&#x5FAE;&#x4FE1;</button>
                     </div>
                 </div>
             </div>
         </div>
 
         <!-- 邯郸市 -->
-        <div class="region-section">
-            <div class="region-header">🏛️ 邯郸市</div>
+        <div class="region-section region-handan">
+            <div class="region-header">&#x1F3ED; &#x90AF;&#x90F8;&#x5E02; <span class="count">4&#x6761;</span></div>
             <div class="policy-list">
                 <div class="policy-item">
-                    <div class="policy-title">邯郸出台10条政策支持OPC发展</div>
-                    <div class="policy-summary">
-                        邯郸市发布《邯郸市支持人工智能OPC创新发展十条政策措施》,设立10亿元科创基金,对OPC科技企业进行股权投资;大模型服务、智能算力租赁费用按实际支出给予30%奖励,相关奖励额度5000万元;已建成OPC社区29个,入驻主体842家,从业者1053名;每年释放不少于100个AI应用场景,提供最长3年免租场地。
-                    </div>
+                    <div class="policy-title">&#x90AF;&#x90F8;&#xFF1A;&#x4E00;&#x56FE;&#x5F15;&#x8DEF;OPC&#x8F7B;&#x677E;&#x843D;&#x5730; &#x5168;&#x57DF;35&#x5BB6;OPC&#x793E;&#x533A;&#x7535;&#x5B50;&#x5730;&#x56FE;&#x4E0A;&#x7EBF;</div>
+                    <div class="policy-summary">&#x90AF;&#x90F8;&#x5E02;&#x653F;&#x52A1;&#x670D;&#x52A1;&#x4E2D;&#x5FC3;&#x4E0A;&#x7EBF;OPC&#x793E;&#x533A;&#x5206;&#x5E03;&#x7535;&#x5B50;&#x5730;&#x56FE;&#xFF0C;&#x5168;&#x57DF;35&#x5BB6;&#x5DF2;&#x5EFA;&#x6210;OPC&#x793E;&#x533A;&#x6309;&#x53BF;&#xFF08;&#x5E02;&#x3001;&#x533A;&#xFF09;&#x5206;&#x533A;&#x5C55;&#x793A;&#xFF0C;&#x5404;&#x793E;&#x533A;&#x540D;&#x79F0;&#x3001;&#x5171;&#x4EAB;&#x5DE5;&#x4F4D;&#x6570;&#x3001;&#x5165;&#x9A7B;&#x4F01;&#x4E1A;&#x548C;&#x6838;&#x5FC3;&#x4E1A;&#x52A1;&#x7B49;&#x4FE1;&#x606F;&#x5B9E;&#x65F6;&#x66F4;&#x65B0;&#x3002;&#x540C;&#x65F6;&#x63A8;&#x884C;&#x5DE5;&#x4F4D;&#x6CE8;&#x518C;&#xFF0C;&#x51ED;&#x5165;&#x9A7B;&#x534F;&#x8BAE;&#x5373;&#x53EF;&#x7533;&#x8BF7;&#x6CE8;&#x518C;&#x4F01;&#x4E1A;&#xFF0C;&#x5B9E;&#x73B0;&#x201C;&#x4E00;&#x4E2A;&#x5DE5;&#x4F4D;&#x5F00;&#x516C;&#x53F8;&#x201D;&#x3002;</div>
+                    <div class="policy-tags"><span class="tag">OPC&#x5730;&#x56FE;</span><span class="tag">&#x5DE5;&#x4F4D;&#x6CE8;&#x518C;</span><span class="tag">&#x4E00;&#x7A97;&#x529E;&#x7406;</span></div>
                     <div class="policy-actions">
-                        <a href="https://sdxw.iqilu.com/w/article/YS0yMS0xNzUwOTc0Mw.html" target="_blank" class="btn btn-primary">📄 查看原文</a>
-                        <button class="btn btn-wechat" onclick="shareToWeChat('邯郸出台10条政策支持OPC发展', 'https://sdxw.iqilu.com/w/article/YS0yMS0xNzUwOTc0Mw.html')">📱 分享到微信</button>
+                        <a class="btn-original" href="https://finance.sina.cn/2026-11-28/detail-inkafyfk7480332.d.html" target="_blank">&#x1F4C4; &#x67E5;&#x770B;&#x539F;&#x6587;</a>
+                        <button class="btn-share" onclick="sharePolicy(&#x27;&#x90AF;&#x90F8;&#xFF1A;&#x4E00;&#x56FE;&#x5F15;&#x8DEF;OPC&#x8F7B;&#x677E;&#x843D;&#x5730; &#x5168;&#x57DF;35&#x5BB6;OPC&#x793E;&#x533A;&#x7535;&#x5B50;&#x5730;&#x56FE;&#x4E0A;&#x7EBF;&#x27;&#x2C; &#x27;https://finance.sina.cn/2026-11-28/detail-inkafyfk7480332.d.html&#x27;)">&#x1F4E4; &#x5206;&#x4EAB;&#x5230;&#x5FAE;&#x4FE1;</button>
                     </div>
                 </div>
-
                 <div class="policy-item">
-                    <div class="policy-title">邯郸OPC借AI乘风而起</div>
-                    <div class="policy-summary">
-                        邯郸经开区科创产业园OPC创享社区通过"经开π"平台发放算力券补贴,首批释放9个场景订单总金额超过130万元,全部由本地团队揭榜交付。魏县潮品(跨境)电商产业园集聚39家OPC,峰峰矿区形成三大OPC社区梯次布局,新注册OPC创业主体48家,构建"注册开办—创业陪跑—订单落地"帮扶闭环。
-                    </div>
+                    <div class="policy-title">&#x90AF;&#x90F8;&#x5E02;&#x4E1B;&#x53F0;&#x533A;OPC&#x521B;&#x4E1A;&#x77E9;&#x9635;&#x52A9;&#x529B;&#x8F7B;&#x521B;&#x4E1A; 193&#x5BB6;OPC&#x843D;&#x5730;</div>
+                    <div class="policy-summary">&#x4E1B;&#x53F0;&#x533A;&#x6784;&#x5EFA;&#x7ACB;&#x4F53;&#x5316;OPC&#x521B;&#x4E1A;&#x670D;&#x52A1;&#x77E9;&#x9635;&#xFF0C;&#x642D;&#x5EFA;&#x201C;&#x793E;&#x533A;&#x5FAE;&#x7AD9;&#x70B9;+&#x5B75;&#x5316;&#x5668;+&#x6838;&#x5FC3;&#x4EA7;&#x4E1A;&#x56ED;&#x201D;&#x591A;&#x7EA7;&#x8054;&#x52A8;&#x4F53;&#x7CFB;&#xFF0C;&#x5168;&#x57DF;&#x5E03;&#x5C40;15&#x4E2A;&#x793E;&#x533A;OPC&#x7AD9;&#x70B9;&#xFF0C;&#x4E3A;&#x9752;&#x5E74;&#x521B;&#x4E1A;&#x8005;&#x63D0;&#x4F9B;&#x514D;&#x8D39;&#x5DE5;&#x4F4D;&#x53CA;&#x5E73;&#x4EF7;&#x5348;&#x9910;&#x3002;&#x7EDF;&#x7B79;&#x56DB;&#x5927;&#x4E13;&#x4E1A;&#x5B75;&#x5316;&#x5668;&#xFF0C;&#x63A8;&#x884C;&#x4E00;&#x7A97;&#x53D7;&#x7406;&#x3001;&#x5E2E;&#x529E;&#x4EE3;&#x529E;&#xFF0C;&#x5B9E;&#x73B0;OPC&#x4F01;&#x4E1A;&#x201C;15&#x5206;&#x949F;&#x62FF;&#x8BC1;&#x201D;&#x3002;&#x76EE;&#x524D;&#x5DF2;&#x6709;193&#x5BB6;OPC&#x521B;&#x4E1A;&#x4E3B;&#x4F53;&#x843D;&#x5730;&#x6210;&#x957F;&#x3002;</div>
+                    <div class="policy-tags"><span class="tag">OPC&#x77E9;&#x9635;</span><span class="tag">15&#x5206;&#x949F;&#x62FF;&#x8BC1;</span><span class="tag">193&#x5BB6;&#x843D;&#x5730;</span></div>
                     <div class="policy-actions">
-                        <a href="https://news.qq.com/rain/a/20261126A0EFFS00" target="_blank" class="btn btn-primary">📄 查看原文</a>
-                        <button class="btn btn-wechat" onclick="shareToWeChat('邯郸OPC借AI乘风而起', 'https://news.qq.com/rain/a/20261126A0EFFS00')">📱 分享到微信</button>
+                        <a class="btn-original" href="https://www.hd.gov.cn/hdyw/xqdt/ct/202611/t20261127_2227680.html" target="_blank">&#x1F4C4; &#x67E5;&#x770B;&#x539F;&#x6587;</a>
+                        <button class="btn-share" onclick="sharePolicy(&#x27;&#x90AF;&#x90F8;&#x5E02;&#x4E1B;&#x53F0;&#x533A;OPC&#x521B;&#x4E1A;&#x77E9;&#x9635;&#x52A9;&#x529B;&#x8F7B;&#x521B;&#x4E1A; 193&#x5BB6;OPC&#x843D;&#x5730;&#x27;&#x2C; &#x27;https://www.hd.gov.cn/hdyw/xqdt/ct/202611/t20261127_2227680.html&#x27;)">&#x1F4E4; &#x5206;&#x4EAB;&#x5230;&#x5FAE;&#x4FE1;</button>
                     </div>
                 </div>
-
                 <div class="policy-item">
-                    <div class="policy-title">大名县创新路径培育OPC创业主体</div>
-                    <div class="policy-summary">
-                        大名县打造4大OPC社区,建设数据标注基地吸引8家企业250人入驻,推行"4小时办结营业执照"服务模式。实施"456路径"(4大载体、5项服务、6大赛道),培育OPC创业主体,推动数字经济发展和传统产业转型升级。
-                    </div>
+                    <div class="policy-title">&#x9B4F;&#x53BF;&#xFF1A;&#x5168;&#x8981;&#x7D20;&#x7CBE;&#x51C6;&#x6276;&#x6301;&#x6253;&#x9020;OPC&#x521B;&#x4E1A;&#x53D1;&#x5C55;&#x65B0;&#x683C;&#x5C40; 73&#x5BB6;&#x5165;&#x9A7B;</div>
+                    <div class="policy-summary">&#x9B4F;&#x53BF;&#x660E;&#x786E;&#x201C;2+1+N&#x201D;&#x5168;&#x57DF;OPC&#x53D1;&#x5C55;&#x601D;&#x8DEF;&#xFF0C;&#x7F16;&#x5236;&#x53BF;&#x7EA7;&#x5B9E;&#x65BD;&#x65B9;&#x6848;&#x548C;&#x6276;&#x6301;&#x653F;&#x7B56;&#x3002;&#x6253;&#x9020;&#x89C6;&#x754C;&#x5DE5;&#x573A;&#x3001;&#x6F6E;&#x54C1;(&#x8DE8;&#x5883;)&#x7535;&#x5546;&#x4EA7;&#x4E1A;&#x56ED;&#x4E24;&#x5927;OPC&#x793E;&#x533A;&#xFF0C;&#x5EFA;&#x6210;&#x9996;&#x4E2A;&#x4E61;&#x6751;OPC&#x521B;&#x4E1A;&#x9A7F;&#x7AD9;&#x3002;&#x5BF9;OPC&#x521B;&#x4E1A;&#x4E3B;&#x4F53;&#x5B9E;&#x884C;&#x6750;&#x6599;&#x7B80;&#x5316;&#x3001;&#x5BB9;&#x7F3A;&#x53D7;&#x7406;&#xFF0C;&#x4E0A;&#x7EBF;OPC&#x667A;&#x80FD;&#x7BA1;&#x7406;&#x670D;&#x52A1;&#x7CFB;&#x7EDF;&#xFF0C;&#x5B9E;&#x73B0;&#x8BA2;&#x5355;&#x667A;&#x80FD;&#x5339;&#x914D;&#x3001;&#x7B97;&#x529B;&#x53CA;&#x8D44;&#x91D1;&#x8FD0;&#x884C;&#x5B9E;&#x65F6;&#x67E5;&#x770B;&#x3002;&#x76EE;&#x524D;&#x4E24;&#x5927;&#x793E;&#x533A;&#x5DF2;&#x5165;&#x9A7B;&#x7ECF;&#x8425;&#x4E3B;&#x4F53;73&#x5BB6;&#x3002;</div>
+                    <div class="policy-tags"><span class="tag">OPC&#x6276;&#x6301;</span><span class="tag">&#x8DE8;&#x5883;&#x7535;&#x5546;</span><span class="tag">&#x4E61;&#x6751;OPC</span></div>
                     <div class="policy-actions">
-                        <button class="btn btn-wechat" onclick="shareToWeChat('大名县创新路径培育OPC创业主体', '')">📱 分享到微信</button>
+                        <a class="btn-original" href="https://dy.163.com/article/LCNT22B205568W0A.html" target="_blank">&#x1F4C4; &#x67E5;&#x770B;&#x539F;&#x6587;</a>
+                        <button class="btn-share" onclick="sharePolicy(&#x27;&#x9B4F;&#x53BF;&#xFF1A;&#x5168;&#x8981;&#x7D20;&#x7CBE;&#x51C6;&#x6276;&#x6301;&#x6253;&#x9020;OPC&#x521B;&#x4E1A;&#x53D1;&#x5C55;&#x65B0;&#x683C;&#x5C40;&#x27;&#x2C; &#x27;https://dy.163.com/article/LCNT22B205568W0A.html&#x27;)">&#x1F4E4; &#x5206;&#x4EAB;&#x5230;&#x5FAE;&#x4FE1;</button>
                     </div>
                 </div>
-
                 <div class="policy-item">
-                    <div class="policy-title">首都科技大咖到邯郸武安</div>
-                    <div class="policy-summary">
-                        2026年北京高校科技成果转化专题路演活动暨首都科技条件平台"百进千"武安专场成功举办。中关村高科技产业促进中心、北京科技大学主办,北京航空航天大学、华北电力大学、北京师范大学、北京科技大学等高校推介科技资源与最新成果,武安62家重点企业参与对接,一批合作意向初步达成。武安共有规上工业企业186家,现代化钢铁产业集群集聚8家钢铁集团,营收超千亿。
-                    </div>
+                    <div class="policy-title">&#x90AF;&#x90F8;&#x5E02;&#x4EBA;&#x5927;&#x8D22;&#x7ECF;&#x59D4;&#x5BF9;OPC&#x4EA7;&#x4E1A;&#x53D1;&#x5C55;&#x60C5;&#x51B5;&#x5F00;&#x5C55;&#x4E13;&#x9879;&#x8C03;&#x7814;</div>
+                    <div class="policy-summary">11&#x6708;25&#x65E5;&#xFF0C;&#x5E02;&#x4EBA;&#x5927;&#x8D22;&#x7ECF;&#x59D4;&#x5BF9;OPC&#x4EA7;&#x4E1A;&#x53D1;&#x5C55;&#x60C5;&#x51B5;&#x5F00;&#x5C55;&#x4E13;&#x9879;&#x8C03;&#x7814;&#xFF0C;&#x5148;&#x540E;&#x8D74;&#x90AF;&#x90F8;&#x7ECF;&#x5F00;&#x533A;&#x79D1;&#x521B;&#x4EA7;&#x4E1A;&#x56ED;OPC&#x521B;&#x4EAB;&#x7A7A;&#x95F4;&#x3001;&#x6C38;&#x5E74;&#x533A;&#x66DC;&#x5883;&#x79D1;&#x6280;OPC&#x793E;&#x533A;&#x5B9E;&#x5730;&#x8C03;&#x7814;&#x3002;&#x8C03;&#x7814;&#x7EC4;&#x6307;&#x51FA;&#xFF0C;OPC&#x4F5C;&#x4E3A;AI&#x65F6;&#x4EE3;&#x8F7B;&#x91CF;&#x5316;&#x79D1;&#x521B;&#x521B;&#x4E1A;&#x7684;&#x65B0;&#x6A21;&#x5F0F;&#xFF0C;&#x662F;&#x57F9;&#x80B2;&#x65B0;&#x8D28;&#x751F;&#x4EA7;&#x529B;&#x3001;&#x53D1;&#x5C55;&#x6570;&#x5B57;&#x7ECF;&#x6D4E;&#x7684;&#x91CD;&#x8981;&#x8F7D;&#x4F53;&#xFF0C;&#x8981;&#x6301;&#x7EED;&#x5B8C;&#x5584;&#x793E;&#x533A;&#x786C;&#x4EF6;&#x8BBE;&#x65BD;&#x4E0E;&#x5168;&#x94FE;&#x6761;&#x5B75;&#x5316;&#x670D;&#x52A1;&#x3002;</div>
+                    <div class="policy-tags"><span class="tag">&#x4EBA;&#x5927;&#x8C03;&#x7814;</span><span class="tag">OPC&#x4EA7;&#x4E1A;</span><span class="tag">&#x65B0;&#x8D28;&#x751F;&#x4EA7;&#x529B;</span></div>
                     <div class="policy-actions">
-                        <a href="https://kjt.hebei.gov.cn/hebkjt/xwzx15/sxkj/hd5/2026112610131969331/index.html" target="_blank" class="btn btn-primary">📄 查看原文</a>
-                        <button class="btn btn-wechat" onclick="shareToWeChat('首都科技大咖到邯郸武安', 'https://kjt.hebei.gov.cn/hebkjt/xwzx15/sxkj/hd5/2026112610131969331/index.html')">📱 分享到微信</button>
+                        <a class="btn-original" href="https://www.hdrd.gov.cn/h-nd-9923.html" target="_blank">&#x1F4C4; &#x67E5;&#x770B;&#x539F;&#x6587;</a>
+                        <button class="btn-share" onclick="sharePolicy(&#x27;&#x90AF;&#x90F8;&#x5E02;&#x4EBA;&#x5927;&#x8D22;&#x7ECF;&#x59D4;&#x5BF9;OPC&#x4EA7;&#x4E1A;&#x53D1;&#x5C55;&#x60C5;&#x51B5;&#x5F00;&#x5C55;&#x4E13;&#x9879;&#x8C03;&#x7814;&#x27;&#x2C; &#x27;https://www.hdrd.gov.cn/h-nd-9923.html&#x27;)">&#x1F4E4; &#x5206;&#x4EAB;&#x5230;&#x5FAE;&#x4FE1;</button>
                     </div>
                 </div>
             </div>
         </div>
 
         <!-- 沧州市 -->
-        <div class="region-section">
-            <div class="region-header">🌊 沧州市</div>
+        <div class="region-section region-cangzhou">
+            <div class="region-header">&#x1F30A; &#x6CA7;&#x5DDE;&#x5E02; <span class="count">2&#x6761;</span></div>
             <div class="policy-list">
                 <div class="policy-item">
-                    <div class="policy-title">沧州高新区入选首批高标准数字园区建设对象名单</div>
-                    <div class="policy-summary">
-                        沧州高新区入选全国首批高标准数字园区建设对象名单(全国91家入选)。沧州工业云平台已集聚5000+企业,计划到2027年实现规上工业企业数字化改造全覆盖。通过数字化转型赋能传统产业转型升级,推动制造业高质量发展。
-                    </div>
+                    <div class="policy-title">&#x6CA7;&#x5DDE;&#x946B;&#x6D77;&#x5316;&#x5DE5;&#x5927;&#x6A21;&#x578B;&#x52A9;&#x529B;&#x7EFF;&#x8272;&#x5316;&#x5DE5;&#x4EA7;&#x4E1A;&#x8F6C;&#x578B;&#x5347;&#x7EA7;</div>
+                    <div class="policy-summary">&#x7701;&#x7B2C;&#x5341;&#x4E00;&#x6B21;&#x515A;&#x4EE3;&#x4F1A;&#x805A;&#x7126;&#x4EA7;&#x4E1A;&#x8F6C;&#x578B;&#x5347;&#x7EA7;&#xFF0C;&#x6CA7;&#x5DDE;&#x946B;&#x6D77;&#x5316;&#x5DE5;&#x5927;&#x6A21;&#x578B;&#x4F5C;&#x4E3A;&#x5168;&#x56FD;&#x9996;&#x4E2A;&#x5316;&#x5DE5;&#x5B89;&#x5168;&#x9886;&#x57DF;&#x5782;&#x76F4;&#x5927;&#x6A21;&#x578B;&#xFF0C;&#x5DF2;&#x5728;&#x5341;&#x591A;&#x4E2A;&#x573A;&#x666F;&#x5B9E;&#x73B0;&#x89C4;&#x6A21;&#x5316;&#x5E94;&#x7528;&#xFF0C;&#x6545;&#x969C;&#x9884;&#x8B66;&#x51C6;&#x786E;&#x7387;&#x548C;&#x5DE1;&#x68C0;&#x6548;&#x7387;&#x663E;&#x8457;&#x63D0;&#x5347;&#x3002;&#x6CA7;&#x5DDE;&#x5C06;&#x89C4;&#x5212;&#x5E03;&#x5C40;&#x4E2D;&#x5316;&#x2014;&#x6E24;&#x6D77;&#x65B0;&#x533A;&#x79D1;&#x6280;&#x4EA7;&#x4E1A;&#x56ED;&#xFF0C;&#x7740;&#x529B;&#x6253;&#x9020;&#x534E;&#x5317;&#x5730;&#x533A;&#x91CD;&#x8981;&#x7684;&#x5408;&#x6210;&#x6750;&#x6599;&#x57FA;&#x5730;&#xFF0C;&#x52A0;&#x5FEB;&#x7EFF;&#x8272;&#x5316;&#x5DE5;&#x4EA7;&#x4E1A;&#x7531;&#x57FA;&#x7840;&#x5316;&#x5DE5;&#x54C1;&#x5411;&#x65B0;&#x6750;&#x6599;&#x3001;&#x7535;&#x5B50;&#x5316;&#x5B66;&#x54C1;&#x65B9;&#x5411;&#x8F6C;&#x578B;&#x3002;</div>
+                    <div class="policy-tags"><span class="tag">&#x5316;&#x5DE5;&#x5927;&#x6A21;&#x578B;</span><span class="tag">&#x7EFF;&#x8272;&#x8F6C;&#x578B;</span><span class="tag">&#x5408;&#x6210;&#x6750;&#x6599;</span></div>
                     <div class="policy-actions">
-                        <button class="btn btn-wechat" onclick="shareToWeChat('沧州高新区入选首批高标准数字园区建设对象名单', '')">📱 分享到微信</button>
+                        <a class="btn-original" href="https://www.hebei.gov.cn/columns/580d0301-2e0b-4152-9dd1-7d7f4e0f4980/202611/27/c7ddae3d-c26b-4996-8611-c7c2919e516d.html" target="_blank">&#x1F4C4; &#x67E5;&#x770B;&#x539F;&#x6587;</a>
+                        <button class="btn-share" onclick="sharePolicy(&#x27;&#x6CA7;&#x5DDE;&#x946B;&#x6D77;&#x5316;&#x5DE5;&#x5927;&#x6A21;&#x578B;&#x52A9;&#x529B;&#x7EFF;&#x8272;&#x5316;&#x5DE5;&#x4EA7;&#x4E1A;&#x8F6C;&#x578B;&#x5347;&#x7EA7;&#x27;&#x2C; &#x27;https://www.hebei.gov.cn/columns/580d0301-2e0b-4152-9dd1-7d7f4e0f4980/202611/27/c7ddae3d-c26b-4996-8611-c7c2919e516d.html&#x27;)">&#x1F4E4; &#x5206;&#x4EAB;&#x5230;&#x5FAE;&#x4FE1;</button>
                     </div>
                 </div>
-
                 <div class="policy-item">
-                    <div class="policy-title">沧州沧东项目入选国家级"人工智能+"能源试点</div>
-                    <div class="policy-summary">
-                        沧州沧东项目入选国家级"人工智能+"能源试点,由远景动力投资建设,打造风光储氢氨充放六位一体综合能源项目。应用天机天枢大模型,建设能碳管理平台,推动能源产业智能化、绿色化转型,为河北省能源创新发展提供示范。
-                    </div>
+                    <div class="policy-title">&#x6CB3;&#x5317;&#x63A8;&#x52A8;&#x6D77;&#x4E0A;&#x6E05;&#x6D01;&#x80FD;&#x6E90;&#x9879;&#x76EE;&#x5EFA;&#x8BBE; &#x6CA7;&#x5DDE;&#x6CBF;&#x6D77;&#x5E03;&#x5C40;&#x98CE;&#x7535;&#x5149;&#x4F0F;</div>
+                    <div class="policy-summary">&#x6309;&#x7167;&#x300A;&#x201C;&#x7EFF;&#x52A8;&#x6E24;&#x6D77;&#x201D;&#x884C;&#x52A8;&#x65B9;&#x6848;(2026-2030&#x5E74;)&#x6CB3;&#x5317;&#x7BC7;&#x300B;&#xFF0C;&#x6CB3;&#x5317;&#x5C06;&#x6709;&#x5E8F;&#x63A8;&#x8FDB;&#x79E6;&#x7687;&#x5C9B;&#x3001;&#x5510;&#x5C71;&#x3001;&#x6CA7;&#x5DDE;&#x6D77;&#x4E0A;&#x6E05;&#x6D01;&#x80FD;&#x6E90;&#x9879;&#x76EE;&#x5EFA;&#x8BBE;&#x3002;&#x63A8;&#x8FDB;&#x6D77;&#x4E0A;&#x98CE;&#x7535;&#x4E0E;&#x6D77;&#x6D0B;&#x77F3;&#x6CB9;&#x3001;&#x6D77;&#x6D0B;&#x7267;&#x573A;&#x3001;&#x6D77;&#x6D0B;&#x7B97;&#x529B;&#x878D;&#x5408;&#x53D1;&#x5C55;&#xFF0C;&#x63A2;&#x7D22;&#x201C;&#x6D77;&#x4E0A;&#x98CE;&#x7535;+&#x7EFF;&#x7535;&#x76F4;&#x8FDE;&#x201D;&#x9879;&#x76EE;&#xFF0C;&#x63A8;&#x52A8;&#x6D77;&#x4E0A;&#x7EFF;&#x7535;&#x5411;&#x94A2;&#x94C1;&#x3001;&#x5316;&#x5DE5;&#x7B49;&#x4E34;&#x6E2F;&#x5927;&#x5DE5;&#x4E1A;&#x70B9;&#x5BF9;&#x70B9;&#x4F9B;&#x7535;&#x3002;&#x5230;2028&#x5E74;&#x5168;&#x7701;&#x65B0;&#x80FD;&#x6E90;&#x91CD;&#x5361;&#x5E02;&#x573A;&#x6E17;&#x900F;&#x7387;&#x8FBE;35%&#x4EE5;&#x4E0A;&#x3002;</div>
+                    <div class="policy-tags"><span class="tag">&#x6D77;&#x4E0A;&#x98CE;&#x7535;</span><span class="tag">&#x7EFF;&#x7535;&#x76F4;&#x8FDE;</span><span class="tag">&#x6D77;&#x6D0B;&#x7B97;&#x529B;</span></div>
                     <div class="policy-actions">
-                        <button class="btn btn-wechat" onclick="shareToWeChat('沧州沧东项目入选国家级"人工智能+"能源试点', '')">📱 分享到微信</button>
-                    </div>
-                </div>
-
-                <div class="policy-item">
-                    <div class="policy-title">鑫海化工大模型助力绿色化工产业转型升级</div>
-                    <div class="policy-summary">
-                        沧州渤海新区黄骅市鑫海化工大模型作为全国首个化工安全领域垂直大模型,已在十多个场景实现规模化应用,故障预警准确率和巡检效率显著提升。沧州市将充分发挥鑫海化工大模型示范带动作用,全力拓展工业大模型在模拟聚合反应、工艺优化、产品研发和节能降耗等领域的应用。
-                    </div>
-                    <div class="policy-actions">
-                        <a href="https://www.hebei.gov.cn/columns/580d0301-2e0b-4152-9dd1-7d7f4e0f4980/202611/27/c7ddae3d-c26b-4996-8611-c7c2919e516d.html" target="_blank" class="btn btn-primary">📄 查看原文</a>
-                        <button class="btn btn-wechat" onclick="shareToWeChat('鑫海化工大模型助力绿色化工产业转型升级', 'https://www.hebei.gov.cn/columns/580d0301-2e0b-4152-9dd1-7d7f4e0f4980/202611/27/c7ddae3d-c26b-4996-8611-c7c2919e516d.html')">📱 分享到微信</button>
+                        <a class="btn-original" href="https://m.solarbe.com/21-0-50040340-1.html" target="_blank">&#x1F4C4; &#x67E5;&#x770B;&#x539F;&#x6587;</a>
+                        <button class="btn-share" onclick="sharePolicy(&#x27;&#x6CB3;&#x5317;&#x63A8;&#x52A8;&#x6D77;&#x4E0A;&#x6E05;&#x6D01;&#x80FD;&#x6E90;&#x9879;&#x76EE;&#x5EFA;&#x8BBE; &#x6CA7;&#x5DDE;&#x6CBF;&#x6D77;&#x5E03;&#x5C40;&#x98CE;&#x7535;&#x5149;&#x4F0F;&#x27;&#x2C; &#x27;https://m.solarbe.com/21-0-50040340-1.html&#x27;)">&#x1F4E4; &#x5206;&#x4EAB;&#x5230;&#x5FAE;&#x4FE1;</button>
                     </div>
                 </div>
             </div>
         </div>
 
         <!-- 天津市 -->
-        <div class="region-section">
-            <div class="region-header">🏙️ 天津市</div>
+        <div class="region-section region-tianjin">
+            <div class="region-header">&#x1F3A1; &#x5929;&#x6D25;&#x5E02; <span class="count">4&#x6761;</span></div>
             <div class="policy-list">
                 <div class="policy-item">
-                    <div class="policy-title">2026年度天津市人工智能科技重大专项等拟立项项目公示</div>
-                    <div class="policy-summary">
-                        天津市科学技术局公示2026年度人工智能科技重大专项、未来产业科技重大专项(未来信息、未来制造、未来能源、未来材料领域)、空天科技重点研发计划拟立项项目名单。公示期为5个工作日,涵盖智能科技、生命科技、低碳科技等重点领域,推动天津科技创新和产业创新深度融合。
-                    </div>
+                    <div class="policy-title">&#x5929;&#x6D25;&#x5E08;&#x8303;&#x5927;&#x5B66;&middot;&#x6CB3;&#x897F;&#x533A;&#x4EA7;&#x5B66;&#x7814;&#x793E;&#x7FA4;&#xFF08;OPC&#x793E;&#x533A;&#xFF09;&#x63ED;&#x724C;</div>
+                    <div class="policy-summary">&#x6CB3;&#x897F;&#x533A;&#x59D4;&#x7EDF;&#x6218;&#x90E8;&#x3001;&#x5929;&#x6D25;&#x5E08;&#x8303;&#x5927;&#x5B66;&#x3001;&#x5929;&#x6D25;&#x51FA;&#x7248;&#x4F20;&#x5A92;&#x96C6;&#x56E2;&#x4E09;&#x65B9;&#x5171;&#x5EFA;OPC&#x793E;&#x533A;&#xFF0C;&#x6807;&#x5FD7;&#x7740;&#x6CB3;&#x897F;&#x533A;AIGC+OPC&#x4EA7;&#x4E1A;&#x751F;&#x6001;&#x5EFA;&#x8BBE;&#x8FC8;&#x51FA;&#x6821;&#x5730;&#x4F01;&#x6DF1;&#x5EA6;&#x878D;&#x5408;&#x5173;&#x952E;&#x4E00;&#x6B65;&#x3002;&#x5929;&#x6D25;&#x5E08;&#x8303;&#x5927;&#x5B66;&#x5DF2;&#x5EFA;&#x6210;&#x5929;&#x6D25;&#x5E02;&#x9996;&#x6240;&#x3001;&#x5168;&#x56FD;&#x5E08;&#x8303;&#x9662;&#x6821;&#x9996;&#x6240;&#x4EBA;&#x5DE5;&#x667A;&#x80FD;&#x5B66;&#x9662;&#xFF0C;&#x8054;&#x5408;&#x8BAD;&#x7EC3;&#x51FA;&#x7248;&#x884C;&#x4E1A;&#x5782;&#x76F4;&#x5927;&#x6A21;&#x578B;&#x3002;&#x793E;&#x533A;&#x6784;&#x5EFA;&#x201C;&#x4EA7;&#x4E1A;&#x7AEF;&#x51FA;&#x573A;&#x666F;&#x3001;&#x5E02;&#x573A;&#x7AEF;&#x62D3;&#x5BA2;&#x6237;&#x3001;&#x9AD8;&#x6821;&#x56E2;&#x961F;&#x505A;&#x6280;&#x672F;&#x3001;&#x7EDF;&#x6218;&#x90E8;&#x95E8;&#x642D;&#x5E73;&#x53F0;&#x201D;&#x534F;&#x540C;&#x8DEF;&#x5F84;&#x3002;</div>
+                    <div class="policy-tags"><span class="tag">&#x4EA7;&#x5B66;&#x7814;OPC</span><span class="tag">&#x6821;&#x5730;&#x4F01;&#x5408;&#x4F5C;</span><span class="tag">AIGC</span></div>
                     <div class="policy-actions">
-                        <a href="https://kxjs.tj.gov.cn/ZWGK4143/TZGG2079/202611/t20261127_7665168.html" target="_blank" class="btn btn-primary">📄 查看原文</a>
-                        <button class="btn btn-wechat" onclick="shareToWeChat('2026年度天津市人工智能科技重大专项等拟立项项目公示', 'https://kxjs.tj.gov.cn/ZWGK4143/TZGG2079/202611/t20261127_7665168.html')">📱 分享到微信</button>
+                        <a class="btn-original" href="https://news.qq.com/rain/a/20261128A0F09S00" target="_blank">&#x1F4C4; &#x67E5;&#x770B;&#x539F;&#x6587;</a>
+                        <button class="btn-share" onclick="sharePolicy(&#x27;&#x5929;&#x6D25;&#x5E08;&#x8303;&#x5927;&#x5B66;&#xB7;&#x6CB3;&#x897F;&#x533A;&#x4EA7;&#x5B66;&#x7814;&#x793E;&#x7FA4;&#xFF08;OPC&#x793E;&#x533A;&#xFF09;&#x63ED;&#x724C;&#x27;&#x2C; &#x27;https://news.qq.com/rain/a/20261128A0F09S00&#x27;)">&#x1F4E4; &#x5206;&#x4EAB;&#x5230;&#x5FAE;&#x4FE1;</button>
                     </div>
                 </div>
-
                 <div class="policy-item">
-                    <div class="policy-title">武清区召开大力发展数字经济主题新闻发布会</div>
-                    <div class="policy-summary">
-                        武清区锚定数字经济千亿级发展目标,今年前三季度数字经济核心规上企业达270家,营收657.63亿元,增速15.3%。全区共有数据中心15个,可支撑智算规模突破2万P,成功入选京津冀蒙算力供给走廊主轴节点,实现京津同城"亚毫秒"网络直通车。采用"场景招商+算力招商+产业链招商"模式,打造算力服务之城、数据要素枢纽、数智产业高地。
-                    </div>
+                    <div class="policy-title">&#x6EE8;&#x6D77;&#x9AD8;&#x65B0;&#x533A;&#x4E3E;&#x529E;&#x9996;&#x5C4A;OPC&#x521B;&#x65B0;&#x5E94;&#x7528;&#x6311;&#x6218;&#x8D5B; 351&#x4E2A;&#x9879;&#x76EE;&#x62A5;&#x540D;</div>
+                    <div class="policy-summary">&#x6EE8;&#x6D77;&#x9AD8;&#x65B0;&#x533A;&#x9996;&#x5C4A;OPC&#x521B;&#x65B0;&#x5E94;&#x7528;&#x6311;&#x6218;&#x8D5B;&#x51B3;&#x8D5B;&#x4E3E;&#x529E;&#xFF0C;&#x8BBE;&#x77ED;&#x89C6;&#x9891;&#x521B;&#x610F;(AIGC&#x7834;&#x5708;&#x7EC4;)&#x548C;&#x573A;&#x666F;&#x5E94;&#x7528;(AiCoding&#x786C;&#x6838;&#x7EC4;)&#x4E24;&#x4E2A;&#x8D5B;&#x9053;&#x3002;&#x5171;&#x5438;&#x5F15;&#x5168;&#x5E02;351&#x4E2A;&#x9879;&#x76EE;&#x62A5;&#x540D;&#xFF0C;&#x5927;&#x5B66;&#x751F;&#x56E2;&#x961F;&#x5360;&#x6BD4;&#x7EA6;80%&#xFF0C;24&#x5C81;&#x4EE5;&#x4E0B;&#x5360;&#x6BD4;87%&#x3002;&#x6D66;&#x53D1;&#x94F6;&#x884C;&#x5929;&#x6D25;&#x5206;&#x884C;&#x53D1;&#x5E03;&#x9762;&#x5411;&#x521D;&#x521B;&#x4F01;&#x4E1A;&#x7684;&#x4E13;&#x9879;&#x91D1;&#x878D;&#x653F;&#x7B56;&#xFF0C;&#x521B;&#x5BA2;&#x661F;OPC&#x793E;&#x533A;&#x63D0;&#x4F9B;&#x514D;&#x8D39;&#x5DE5;&#x4F4D;&#x3001;&#x8BA2;&#x5355;&#x5BF9;&#x63A5;&#x3001;&#x653F;&#x52A1;&#x4EE3;&#x529E;&#x7B49;&#x4E00;&#x63FD;&#x5B50;&#x652F;&#x6301;&#x3002;</div>
+                    <div class="policy-tags"><span class="tag">OPC&#x6311;&#x6218;&#x8D5B;</span><span class="tag">351&#x4E2A;&#x9879;&#x76EE;</span><span class="tag">&#x5927;&#x5B66;&#x751F;&#x521B;&#x4E1A;</span></div>
                     <div class="policy-actions">
-                        <a href="https://ex.chinadaily.com.cn/exchange/partners/82/rss/channel/cn/columns/j3u3t6/stories/WS6b07979ce4b0e14252fcd8b8.html" target="_blank" class="btn btn-primary">📄 查看原文</a>
-                        <button class="btn btn-wechat" onclick="shareToWeChat('武清区召开大力发展数字经济主题新闻发布会', 'https://ex.chinadaily.com.cn/exchange/partners/82/rss/channel/cn/columns/j3u3t6/stories/WS6b07979ce4b0e14252fcd8b8.html')">📱 分享到微信</button>
+                        <a class="btn-original" href="http://news.big5.enorth.com.cn/system/2026/11/28/060043839.shtml" target="_blank">&#x1F4C4; &#x67E5;&#x770B;&#x539F;&#x6587;</a>
+                        <button class="btn-share" onclick="sharePolicy(&#x27;&#x6EE8;&#x6D77;&#x9AD8;&#x65B0;&#x533A;&#x4E3E;&#x529E;&#x9996;&#x5C4A;OPC&#x521B;&#x65B0;&#x5E94;&#x7528;&#x6311;&#x6218;&#x8D5B; 351&#x4E2A;&#x9879;&#x76EE;&#x62A5;&#x540D;&#x27;&#x2C; &#x27;http://news.big5.enorth.com.cn/system/2026/11/28/060043839.shtml&#x27;)">&#x1F4E4; &#x5206;&#x4EAB;&#x5230;&#x5FAE;&#x4FE1;</button>
                     </div>
                 </div>
-
                 <div class="policy-item">
-                    <div class="policy-title">武清区建强算力底座培育产业生态</div>
-                    <div class="policy-summary">
-                        武清区建设算力调度综合服务平台,打造Token工厂模式,已建成100家智能工厂,529家企业通过数字化转型验收。引进智谱AI、九章云极等头部企业,构建完善的数字经济产业生态。通过算力基础设施优势,吸引大模型训练推理、工业互联网、车联网、金融科技等领域企业集聚发展。
-                    </div>
+                    <div class="policy-title">&#x5929;&#x6D25;&#x6B66;&#x6E05;&#x63A8;&#x52A8;&#x6570;&#x5B57;&#x7ECF;&#x6D4E;&#x4EA7;&#x4E1A;&#x8FC8;&#x5411;&#x5343;&#x4EBF;&#x7EA7; OPC&#x793E;&#x533A;&#x5DF2;&#x843D;&#x5730;70&#x4F59;&#x5BB6;</div>
+                    <div class="policy-summary">&#x6B66;&#x6E05;&#x533A;&#x6DF1;&#x5316;&#x201C;1+3+X&#x201D;&#x516C;&#x5171;&#x6570;&#x636E;&#x6388;&#x6743;&#x8FD0;&#x8425;&#x5236;&#x5EA6;&#x4F53;&#x7CFB;&#xFF0C;&#x53D1;&#x5E03;&#x9AD8;&#x8D28;&#x91CF;&#x6570;&#x636E;&#x96C6;62&#x4E2A;&#x3001;&#x603B;&#x89C4;&#x6A21;&#x8D85;24TB&#x3002;&#x5DF2;&#x843D;&#x5730;30&#x4E2A;AI&#x5E94;&#x7528;&#x573A;&#x666F;&#xFF0C;592&#x5BB6;&#x8BD5;&#x70B9;&#x4F01;&#x4E1A;&#x7B7E;&#x7EA6;&#xFF0C;529&#x5BB6;&#x5B8C;&#x6210;&#x6570;&#x5B57;&#x5316;&#x6D4B;&#x8BC4;&#x8FBE;&#x4E8C;&#x7EA7;&#x4EE5;&#x4E0A;&#x3002;OPC&#x751F;&#x6001;&#x793E;&#x533A;&#x5DF2;&#x843D;&#x5730;&#x4F01;&#x4E1A;70&#x4F59;&#x5BB6;&#x3001;&#x610F;&#x5411;40&#x4F59;&#x5BB6;&#xFF0C;&#x6BCF;&#x5E74;&#x53D1;&#x5E03;&#x4E0D;&#x4F4E;&#x4E8E;100&#x4E2A;&#x771F;&#x5B9E;&#x5546;&#x4E1A;&#x8BA2;&#x5355;&#x3002;</div>
+                    <div class="policy-tags"><span class="tag">&#x6570;&#x5B57;&#x7ECF;&#x6D4E;</span><span class="tag">&#x6570;&#x636E;&#x8981;&#x7D20;</span><span class="tag">OPC&#x793E;&#x533A;</span></div>
                     <div class="policy-actions">
-                        <button class="btn btn-wechat" onclick="shareToWeChat('武清区建强算力底座培育产业生态', '')">📱 分享到微信</button>
+                        <a class="btn-original" href="http://www.tj.news.cn/20261127/0b98d825ce444042ab48bd82ec6537c1/c.html" target="_blank">&#x1F4C4; &#x67E5;&#x770B;&#x539F;&#x6587;</a>
+                        <button class="btn-share" onclick="sharePolicy(&#x27;&#x5929;&#x6D25;&#x6B66;&#x6E05;&#x63A8;&#x52A8;&#x6570;&#x5B57;&#x7ECF;&#x6D4E;&#x4EA7;&#x4E1A;&#x8FC8;&#x5411;&#x5343;&#x4EBF;&#x7EA7;&#x27;&#x2C; &#x27;http://www.tj.news.cn/20261127/0b98d825ce444042ab48bd82ec6537c1/c.html&#x27;)">&#x1F4E4; &#x5206;&#x4EAB;&#x5230;&#x5FAE;&#x4FE1;</button>
                     </div>
                 </div>
-
                 <div class="policy-item">
-                    <div class="policy-title">武清区推动数字经济发展规划</div>
-                    <div class="policy-summary">
-                        武清区编制印发《武清区数字经济发展"十五五"规划》,统领衔接《武清区数字经济高质量发展三年行动方案》。以高村数智创新园为核心,打造通武廊国家数据产业集聚区,构建"芯算数模端"全链条数字经济体系。中国电信、中国移动等一批数据中心相继落地,安擎、融科联创等服务器制造企业成为行业领军者。
-                    </div>
+                    <div class="policy-title">&#x5929;&#x6D25;&#x5E02;&#x79D1;&#x6280;&#x5C40;&#x516C;&#x793A;2026&#x5E74;&#x5927;&#x578B;&#x79D1;&#x7814;&#x4EEA;&#x5668;&#x5F00;&#x653E;&#x5171;&#x4EAB;&#x8BC4;&#x4EF7;&#x62DF;&#x5956;&#x52B1;&#x5355;&#x4F4D;</div>
+                    <div class="policy-summary">&#x5E02;&#x79D1;&#x6280;&#x5C40;&#x7EC4;&#x7EC7;&#x5F00;&#x5C55;2026&#x5E74;&#x5927;&#x578B;&#x79D1;&#x7814;&#x4EEA;&#x5668;&#x5F00;&#x653E;&#x5171;&#x4EAB;&#x8BC4;&#x4EF7;&#x5DE5;&#x4F5C;&#xFF0C;&#x5929;&#x6D25;&#x5927;&#x5B66;&#x7B49;11&#x5BB6;&#x5355;&#x4F4D;&#x8BC4;&#x4EF7;&#x7ED3;&#x679C;&#x4E3A;&#x4F18;&#x79C0;&#xFF0C;&#x5929;&#x6D25;&#x5E08;&#x8303;&#x5927;&#x5B66;&#x7B49;22&#x5BB6;&#x5355;&#x4F4D;&#x8BC4;&#x4EF7;&#x7ED3;&#x679C;&#x4E3A;&#x826F;&#x597D;&#xFF0C;&#x62DF;&#x7ED9;&#x4E88;&#x5E02;&#x8D22;&#x653F;&#x8D44;&#x91D1;&#x5956;&#x52B1;&#x3002;&#x540C;&#x65F6;&#x8BC4;&#x9009;&#x4F18;&#x79C0;&#x670D;&#x52A1;&#x6848;&#x4F8B;10&#x9879;&#xFF0C;&#x65E8;&#x5728;&#x6FC0;&#x53D1;&#x5927;&#x578B;&#x4EEA;&#x5668;&#x5171;&#x4EAB;&#x673A;&#x7EC4;&#x5BF9;&#x5916;&#x670D;&#x52A1;&#x6D3B;&#x529B;&#xFF0C;&#x652F;&#x6491;&#x79D1;&#x6280;&#x521B;&#x65B0;&#x3002;</div>
+                    <div class="policy-tags"><span class="tag">&#x4EEA;&#x5668;&#x5171;&#x4EAB;</span><span class="tag">&#x8D22;&#x653F;&#x5956;&#x52B1;</span><span class="tag">&#x79D1;&#x6280;&#x521B;&#x65B0;</span></div>
                     <div class="policy-actions">
-                        <button class="btn btn-wechat" onclick="shareToWeChat('武清区推动数字经济发展规划', '')">📱 分享到微信</button>
+                        <a class="btn-original" href="https://kxjs.tj.gov.cn/ZWGK4143/TZGG2079/202611/t20261127_7665472.html" target="_blank">&#x1F4C4; &#x67E5;&#x770B;&#x539F;&#x6587;</a>
+                        <button class="btn-share" onclick="sharePolicy(&#x27;&#x5929;&#x6D25;&#x5E02;&#x79D1;&#x6280;&#x5C40;&#x516C;&#x793A;2026&#x5E74;&#x5927;&#x578B;&#x79D1;&#x7814;&#x4EEA;&#x5668;&#x5F00;&#x653E;&#x5171;&#x4EAB;&#x8BC4;&#x4EF7;&#x62DF;&#x5956;&#x52B1;&#x5355;&#x4F4D;&#x27;&#x2C; &#x27;https://kxjs.tj.gov.cn/ZWGK4143/TZGG2079/202611/t20261127_7665472.html&#x27;)">&#x1F4E4; &#x5206;&#x4EAB;&#x5230;&#x5FAE;&#x4FE1;</button>
                     </div>
                 </div>
             </div>
         </div>
 
         <!-- 苏州市 -->
-        <div class="region-section">
-            <div class="region-header">🏞️ 苏州市</div>
+        <div class="region-section region-suzhou">
+            <div class="region-header">&#x1F3EF; &#x82CF;&#x5DDE;&#x5E02; <span class="count">3&#x6761;</span></div>
             <div class="policy-list">
                 <div class="policy-item">
-                    <div class="policy-title">关于开展意向申报2026年度江苏省科学技术奖预征集工作的通知</div>
-                    <div class="policy-summary">
-                        苏州工业园区发布2026年度江苏省科学技术奖预征集通知,截止时间为2026年12月15日。优先支持承担并通过验收的省级以上重点项目,包括国家重点研发计划项目、省科技重大专项项目等。参与预申报且经过评估筛选出的项目将优先获得2026年江苏省科学技术奖的提名名额,最终获奖企业除省市政策奖励外,园区科创委将给予额外奖励。
-                    </div>
+                    <div class="policy-title">&#x300A;&#x82CF;&#x5DDE;&#x5E02;&#x4EBA;&#x5DE5;&#x667A;&#x80FD;&#x4EA7;&#x4E1A;&#x53D1;&#x5C55;&#x548C;&#x5E94;&#x7528;&#x4FC3;&#x8FDB;&#x6761;&#x4F8B;&#x300B;12&#x6708;1&#x65E5;&#x65BD;&#x884C; &#x5168;&#x56FD;&#x9996;&#x90E8;&#x5730;&#x7EA7;&#x5E02;AI&#x6CD5;&#x89C4;</div>
+                    <div class="policy-summary">&#x300A;&#x82CF;&#x5DDE;&#x5E02;&#x4EBA;&#x5DE5;&#x667A;&#x80FD;&#x4EA7;&#x4E1A;&#x53D1;&#x5C55;&#x548C;&#x5E94;&#x7528;&#x4FC3;&#x8FDB;&#x6761;&#x4F8B;&#x300B;&#x5C06;&#x4E8E;12&#x6708;1&#x65E5;&#x6B63;&#x5F0F;&#x65BD;&#x884C;&#xFF0C;&#x662F;&#x6C5F;&#x82CF;&#x7701;&#x9996;&#x90E8;&#x3001;&#x5168;&#x56FD;&#x9996;&#x90E8;&#x5730;&#x7EA7;&#x5E02;&#x4EBA;&#x5DE5;&#x667A;&#x80FD;&#x5730;&#x65B9;&#x6027;&#x6CD5;&#x89C4;&#x3002;&#x5171;7&#x7AE0;61&#x6761;&#xFF0C;&#x7EDF;&#x7B79;&#x63A8;&#x8FDB;&#x6570;&#x636E;&#x3001;&#x7B97;&#x529B;&#x3001;&#x7535;&#x529B;&#x3001;&#x7F51;&#x7EDC;&#x7B49;&#x8D44;&#x6E90;&#x534F;&#x540C;&#x4F9B;&#x7ED9;&#x3002;&#x7B2C;19&#x6761;&#x4E13;&#x95E8;&#x5BF9;OPC&#x521B;&#x65B0;&#x521B;&#x4E1A;&#x751F;&#x6001;&#x548C;&#x6807;&#x6746;&#x793E;&#x533A;&#x5EFA;&#x8BBE;&#x4F5C;&#x51FA;&#x89C4;&#x5B9A;&#xFF0C;&#x660E;&#x786E;&#x63A8;&#x52A8;&#x6784;&#x5EFA;&#x5168;&#x8981;&#x7D20;&#x652F;&#x6491;&#x4F53;&#x7CFB;&#xFF0C;&#x652F;&#x6301;OPC&#x878D;&#x5165;&#x4EA7;&#x4E1A;&#x94FE;&#x3001;&#x4F9B;&#x5E94;&#x94FE;&#x3001;&#x521B;&#x65B0;&#x94FE;&#x3002;&#x628A;&#x652F;&#x6301;OPC&#x53D1;&#x5C55;&#x5199;&#x8FDB;&#x5730;&#x65B9;&#x6027;&#x6CD5;&#x89C4;&#xFF0C;&#x5168;&#x56FD;&#x5C1A;&#x5C5E;&#x9996;&#x6B21;&#x3002;</div>
+                    <div class="policy-tags"><span class="tag">AI&#x7ACB;&#x6CD5;</span><span class="tag">OPC&#x5165;&#x6CD5;</span><span class="tag">&#x5168;&#x56FD;&#x9996;&#x521B;</span></div>
                     <div class="policy-actions">
-                        <a href="https://sst.suzhou.gov.cn/appx/zcfw/zhengceku/policy?id=39747" target="_blank" class="btn btn-primary">📄 查看原文</a>
-                        <button class="btn btn-wechat" onclick="shareToWeChat('关于开展意向申报2026年度江苏省科学技术奖预征集工作的通知', 'https://sst.suzhou.gov.cn/appx/zcfw/zhengceku/policy?id=39747')">📱 分享到微信</button>
+                        <a class="btn-original" href="https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN2026111210022594ccb35a" target="_blank">&#x1F4C4; &#x67E5;&#x770B;&#x539F;&#x6587;</a>
+                        <button class="btn-share" onclick="sharePolicy(&#x27;&#x300A;&#x82CF;&#x5DDE;&#x5E02;&#x4EBA;&#x5DE5;&#x667A;&#x80FD;&#x4EA7;&#x4E1A;&#x53D1;&#x5C55;&#x548C;&#x5E94;&#x7528;&#x4FC3;&#x8FDB;&#x6761;&#x4F8B;&#x300B;12&#x6708;1&#x65E5;&#x65BD;&#x884C;&#x27;&#x2C; &#x27;https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN2026111210022594ccb35a&#x27;)">&#x1F4E4; &#x5206;&#x4EAB;&#x5230;&#x5FAE;&#x4FE1;</button>
                     </div>
                 </div>
-
                 <div class="policy-item">
-                    <div class="policy-title">苏州市制造业重点行业人工智能应用赋能中心(第二批)建设单位名单公示</div>
-                    <div class="policy-summary">
-                        苏州市公示第二批制造业重点行业人工智能应用赋能中心建设单位名单,阿丘机器人科技(苏州)有限公司等5家单位入选。公示期为2026年11月26日至12月2日。此举旨在推动人工智能赋能新型工业化,促进人工智能与先进制造业深度融合,加快建设人工智能赋能新型工业化先导区。
-                    </div>
+                    <div class="policy-title">&#x82CF;&#x5DDE;&#x6DF1;&#x5316;&#x201C;&#x4EBA;&#x5DE5;&#x667A;&#x80FD;+&#x201D;&#x573A;&#x666F; &#x5177;&#x8EAB;&#x667A;&#x80FD;&#x4EA7;&#x4E1A;&#x52A0;&#x901F;&#x53D1;&#x5C55;</div>
+                    <div class="policy-summary">&#x82CF;&#x5DDE;&#x201C;&#x5341;&#x4E94;&#x4E94;&#x201D;&#x671F;&#x95F4;&#x5C06;&#x6301;&#x7EED;&#x6DF1;&#x5316;&#x5177;&#x8EAB;&#x667A;&#x80FD;&#x7B49;&#x524D;&#x6CBF;&#x65B9;&#x5411;&#xFF0C;&#x652F;&#x6301;&#x9F99;&#x5934;&#x4F01;&#x4E1A;&#x5EFA;&#x8BBE;&#x8BAD;&#x7EC3;&#x573A;&#x548C;&#x6570;&#x636E;&#x91C7;&#x96C6;&#x4E2D;&#x5FC3;&#xFF0C;&#x652F;&#x6301;&#x6570;&#x636E;&#x670D;&#x52A1;&#x3001;&#x5DE5;&#x4E1A;&#x5927;&#x6A21;&#x578B;&#x53CA;&#x667A;&#x80FD;&#x4F53;&#x7814;&#x53D1;&#xFF0C;&#x5F00;&#x5C55;&#x201C;AI+&#x5236;&#x9020;&#x201D;&#x4E13;&#x9879;&#x8BCA;&#x65AD;&#xFF0C;&#x5065;&#x5168;&#x201C;&#x57FA;&#x7840;&#x7EA7;&#x2014;&#x5148;&#x8FDB;&#x7EA7;&#x2014;&#x5353;&#x8D8A;&#x7EA7;&#x201D;&#x68AF;&#x5EA6;&#x57F9;&#x80B2;&#x673A;&#x5236;&#x3002;&#x76EE;&#x524D;&#x82CF;&#x5DDE;&#x5177;&#x8EAB;&#x667A;&#x80FD;&#x4EA7;&#x4E1A;&#x5DF2;&#x5F62;&#x6210;&#x4ECE;&#x6838;&#x5FC3;&#x96F6;&#x90E8;&#x4EF6;&#x5230;&#x6574;&#x673A;&#x96C6;&#x6210;&#x7684;&#x5B8C;&#x6574;&#x4EA7;&#x4E1A;&#x94FE;&#x6761;&#x3002;1-9&#x6708;&#x4EBA;&#x5DE5;&#x667A;&#x80FD;&#x91CD;&#x70B9;&#x4EA7;&#x4E1A;&#x8425;&#x6536;2995.45&#x4EBF;&#x5143;&#x3001;&#x540C;&#x6BD4;&#x589E;&#x957F;21.52%&#x3002;</div>
+                    <div class="policy-tags"><span class="tag">&#x5177;&#x8EAB;&#x667A;&#x80FD;</span><span class="tag">AI+&#x5236;&#x9020;</span><span class="tag">&#x4EA7;&#x4E1A;&#x589E;&#x957F;</span></div>
                     <div class="policy-actions">
-                        <a href="https://sst.suzhou.gov.cn/appx/zcfw/zhengceku/policy?id=39748" target="_blank" class="btn btn-primary">📄 查看原文</a>
-                        <button class="btn btn-wechat" onclick="shareToWeChat('苏州市制造业重点行业人工智能应用赋能中心(第二批)建设单位名单公示', 'https://sst.suzhou.gov.cn/appx/zcfw/zhengceku/policy?id=39748')">📱 分享到微信</button>
+                        <a class="btn-original" href="https://money.2500sz.com/doc/2026/11/27/1240622.shtml" target="_blank">&#x1F4C4; &#x67E5;&#x770B;&#x539F;&#x6587;</a>
+                        <button class="btn-share" onclick="sharePolicy(&#x27;&#x82CF;&#x5DDE;&#x6DF1;&#x5316;&#x201C;&#x4EBA;&#x5DE5;&#x667A;&#x80FD;+&#x201D;&#x573A;&#x666F; &#x5177;&#x8EAB;&#x667A;&#x80FD;&#x4EA7;&#x4E1A;&#x52A0;&#x901F;&#x53D1;&#x5C55;&#x27;&#x2C; &#x27;https://money.2500sz.com/doc/2026/11/27/1240622.shtml&#x27;)">&#x1F4E4; &#x5206;&#x4EAB;&#x5230;&#x5FAE;&#x4FE1;</button>
                     </div>
                 </div>
-
                 <div class="policy-item">
-                    <div class="policy-title">关于做好能源领域科技装备工作总结和"人工智能+"能源高质量发展实践案例征集工作的通知</div>
-                    <div class="policy-summary">
-                        苏州工业园区征集"人工智能+"能源高质量发展实践案例,申报截止时间为2026年12月1日17:00。申报范围涵盖电网、新能源、能源新业态、火电、煤炭、油气、零碳园区、核电等8个领域。申报单位须为江苏省内注册的独立法人企业,具有较好的经济实力、技术研发和融合创新能力。每个单位可推荐1个案例,园区合计可推荐2个案例上报。
-                    </div>
+                    <div class="policy-title">&#x59D1;&#x82CF;&#x533A;&#x201C;&#x4EBA;&#x5DE5;&#x667A;&#x80FD;&#x201D;+&#x6280;&#x80FD;&#x4EBA;&#x624D;&#x4E13;&#x9879;&#x57F9;&#x8BAD;&#x8865;&#x8D34;&#x53D1;&#x653E;</div>
+                    <div class="policy-summary">&#x6309;&#x7167;&#x300A;&#x5173;&#x4E8E;&#x5F00;&#x5C55;2026&#x5E74;&#x201C;&#x4EBA;&#x5DE5;&#x667A;&#x80FD;&#x201D;+&#x6280;&#x80FD;&#x4EBA;&#x624D;&#x4E13;&#x9879;&#x57F9;&#x8BAD;&#x884C;&#x52A8;&#x7684;&#x901A;&#x77E5;&#x300B;&#x8981;&#x6C42;&#xFF0C;&#x7ECF;&#x673A;&#x6784;&#x7533;&#x62A5;&#x3001;&#x533A;&#x4EBA;&#x793E;&#x90E8;&#x95E8;&#x5BA1;&#x6838;&#xFF0C;&#x62DF;&#x5BF9;&#x5B8C;&#x6210;&#x201C;&#x4EBA;&#x5DE5;&#x667A;&#x80FD;&#x201D;+&#x6280;&#x80FD;&#x4EBA;&#x624D;&#x4E13;&#x9879;&#x57F9;&#x8BAD;&#x5E76;&#x53D6;&#x5F97;&#x76F8;&#x5173;&#x8BC1;&#x4E66;&#x7684;1&#x5BB6;&#x5B9A;&#x70B9;&#x57F9;&#x8BAD;&#x673A;&#x6784;94&#x540D;&#x4EBA;&#x5458;&#xFF0C;&#x6309;&#x76F8;&#x5173;&#x6807;&#x51C6;&#x7ED9;&#x4E88;&#x57F9;&#x8BAD;&#x8865;&#x8D34;&#x3002;&#x516C;&#x793A;&#x671F;&#x4E3A;2026&#x5E74;11&#x6708;27&#x65E5;&#x81F3;12&#x6708;3&#x65E5;&#x3002;</div>
+                    <div class="policy-tags"><span class="tag">&#x4EBA;&#x624D;&#x57F9;&#x8BAD;</span><span class="tag">&#x57F9;&#x8BAD;&#x8865;&#x8D34;</span><span class="tag">AI&#x6280;&#x80FD;</span></div>
                     <div class="policy-actions">
-                        <a href="https://sst.suzhou.gov.cn/appx/zcfw/zhengceku/policy?id=39746" target="_blank" class="btn btn-primary">📄 查看原文</a>
-                        <button class="btn btn-wechat" onclick="shareToWeChat('关于做好能源领域科技装备工作总结和"人工智能+"能源高质量发展实践案例征集工作的通知', 'https://sst.suzhou.gov.cn/appx/zcfw/zhengceku/policy?id=39746')">📱 分享到微信</button>
+                        <a class="btn-original" href="https://www.gusu.gov.cn/gsq/sbjy/202611/1bcdaf85e47c46b298256d15c0192d75.shtml" target="_blank">&#x1F4C4; &#x67E5;&#x770B;&#x539F;&#x6587;</a>
+                        <button class="btn-share" onclick="sharePolicy(&#x27;&#x59D1;&#x82CF;&#x533A;&#x201C;&#x4EBA;&#x5DE5;&#x667A;&#x80FD;&#x201D;+&#x6280;&#x80FD;&#x4EBA;&#x624D;&#x4E13;&#x9879;&#x57F9;&#x8BAD;&#x8865;&#x8D34;&#x53D1;&#x653E;&#x27;&#x2C; &#x27;https://www.gusu.gov.cn/gsq/sbjy/202611/1bcdaf85e47c46b298256d15c0192d75.shtml&#x27;)">&#x1F4E4; &#x5206;&#x4EAB;&#x5230;&#x5FAE;&#x4FE1;</button>
                     </div>
                 </div>
             </div>
         </div>
 
         <div class="footer">
-            <p>科技政策日报 | 每日自动更新 | 数据来源:各地科技部门官网</p>
-            <p>© 2026 一站式科技服务</p>
+            <p>&#x1F4CB; &#x4E00;&#x7AD9;&#x5F0F;&#x79D1;&#x6280;&#x653F;&#x7B56;&#x65E5;&#x62A5; &middot; &#x6BCF;&#x65E5;&#x81EA;&#x52A8;&#x66F4;&#x65B0;</p>
+            <p style="margin-top: 6px;">&#x6570;&#x636E;&#x6765;&#x6E90;&#xFF1A;&#x5404;&#x5730;&#x653F;&#x5E9C;&#x5B98;&#x7F51;&#x3001;&#x79D1;&#x6280;&#x5385;&#x5C40;&#x3001;&#x6743;&#x5A01;&#x5A92;&#x4F53;</p>
         </div>
     </div>
 
-    <!-- Share Modal -->
-    <div id="shareModal" class="modal">
-        <div class="modal-content">
-            <span class="modal-close" onclick="closeShareModal()">&times;</span>
-            <div class="qrcode-container">
-                <div class="qrcode-title">📱 分享到微信</div>
-                <div id="qrcode"></div>
-                <div class="share-tip">
-                    <p><strong>分享方式:</strong></p>
-                    <p>1. 长按上方二维码保存至相册</p>
-                    <p>2. 打开微信扫一扫,选择相册图片</p>
-                    <p>3. 或直接复制链接发送给微信好友</p>
-                </div>
-            </div>
-            <div style="margin-top: 20px;">
-                <button class="btn btn-primary" onclick="copyLink()" style="width: 100%;">📋 复制链接</button>
-            </div>
+    <div class="toast" id="toast"></div>
+    <div class="share-modal" id="shareModal" onclick="closeModal(event)">
+        <div class="share-modal-content" onclick="event.stopPropagation()">
+            <h3>&#x1F4E4; &#x5206;&#x4EAB;&#x5230;&#x5FAE;&#x4FE1;</h3>
+            <div class="share-text" id="shareText"></div>
+            <button class="btn-copy" onclick="copyShareText()">&#x1F4CB; &#x590D;&#x5236;&#x6587;&#x672C;</button>
+            <button class="btn-close-modal" onclick="closeShareModal()">&#x5173;&#x95ED;</button>
         </div>
     </div>
 
     <script>
-        let currentShareUrl = '';
-        let currentShareTitle = '';
-
-        function shareToWeChat(title, url) {
-            currentShareTitle = title;
-            currentShareUrl = url || window.location.href;
-            
-            // Generate QR code
-            const qrcodeContainer = document.getElementById('qrcode');
-            qrcodeContainer.innerHTML = '';
-            
-            // Use QR code API (you can replace with your preferred QR code generator)
-            const qrImg = document.createElement('img');
-            qrImg.src = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${encodeURIComponent(currentShareUrl)}`;
-            qrImg.style.width = '200px';
-            qrImg.style.height = '200px';
-            qrImg.style.margin = '0 auto';
-            qrImg.style.display = 'block';
-            qrcodeContainer.appendChild(qrImg);
-            
-            // Show modal
-            document.getElementById('shareModal').style.display = 'block';
+        function showToast(msg) {
+            var t = document.getElementById('toast');
+            t.textContent = msg;
+            t.style.display = 'block';
+            setTimeout(function() { t.style.display = 'none'; }, 2000);
         }
-
-        function closeShareModal() {
-            document.getElementById('shareModal').style.display = 'none';
+        function sharePolicy(title, url) {
+            var text = '\u3010\u4E00\u7AD9\u5F0F\u79D1\u6280\u653F\u7B56\u65E5\u62A5\u3011' + title + '\n' + url;
+            document.getElementById('shareText').textContent = text;
+            document.getElementById('shareModal').style.display = 'flex';
         }
-
-        function copyLink() {
-            const textArea = document.createElement('textarea');
-            textArea.value = currentShareUrl;
-            textArea.style.position = 'fixed';
-            textArea.style.opacity = '0';
-            document.body.appendChild(textArea);
-            textArea.select();
-            
-            try {
+        function copyShareText() {
+            var text = document.getElementById('shareText').textContent;
+            if (navigator.clipboard) {
+                navigator.clipboard.writeText(text).then(function() { showToast('\u2705 \u5DF2\u590D\u5236\u5230\u526A\u8D34\u677F\uFF0C\u53EF\u7C98\u8D34\u5230\u5FAE\u4FE1\u5206\u4EAB'); });
+            } else {
+                var ta = document.createElement('textarea');
+                ta.value = text;
+                document.body.appendChild(ta);
+                ta.select();
                 document.execCommand('copy');
-                alert('链接已复制到剪贴板!');
-            } catch (err) {
-                alert('复制失败,请手动复制链接: ' + currentShareUrl);
+                document.body.removeChild(ta);
+                showToast('\u2705 \u5DF2\u590D\u5236\u5230\u526A\u8D34\u677F\uFF0C\u53EF\u7C98\u8D34\u5230\u5FAE\u4FE1\u5206\u4EAB');
             }
-            
-            document.body.removeChild(textArea);
+            closeShareModal();
         }
-
-        // Close modal when clicking outside
-        window.onclick = function(event) {
-            const modal = document.getElementById('shareModal');
-            if (event.target == modal) {
-                modal.style.display = 'none';
-            }
-        }
+        function closeModal(e) { if (e.target === document.getElementById('shareModal')) closeShareModal(); }
+        function closeShareModal() { document.getElementById('shareModal').style.display = 'none'; }
     </script>
 </body>
 </html>
