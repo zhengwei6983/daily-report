@@ -3,341 +3,485 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>一站式科技政策日报 - 2026年12月5日</title>
+<title>一站式科技政策日报 | 2026年12月6日</title>
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; background: #f0f2f5; color: #333; line-height: 1.6; }
-.header { background: linear-gradient(135deg, #1a73e8, #4285f4, #5e97f6); color: #fff; padding: 32px 20px; text-align: center; }
-.header h1 { font-size: 28px; margin-bottom: 8px; letter-spacing: 2px; }
-.header .date { font-size: 18px; opacity: 0.9; }
-.header .stats { margin-top: 12px; font-size: 14px; opacity: 0.85; }
-.header .stats span { background: rgba(255,255,255,0.2); padding: 4px 12px; border-radius: 20px; margin: 0 4px; display: inline-block; margin-top: 4px; }
-.container { max-width: 800px; margin: 0 auto; padding: 20px 16px; }
-.region-section { margin-bottom: 24px; }
-.region-title { font-size: 20px; font-weight: 700; color: #fff; padding: 12px 20px; border-radius: 10px 10px 0 0; display: flex; align-items: center; gap: 8px; }
+.header { background: linear-gradient(135deg, #1a73e8 0%, #0d47a1 100%); color: #fff; padding: 30px 20px; text-align: center; }
+.header h1 { font-size: 28px; margin-bottom: 8px; }
+.header .date { font-size: 16px; opacity: 0.9; }
+.header .subtitle { font-size: 13px; opacity: 0.7; margin-top: 6px; }
+.container { max-width: 900px; margin: 0 auto; padding: 20px 16px 40px; }
+.region-section { margin-bottom: 28px; }
+.region-title { font-size: 20px; font-weight: 700; color: #1a73e8; padding: 12px 16px; background: #fff; border-left: 4px solid #1a73e8; border-radius: 0 8px 8px 0; margin-bottom: 14px; display: flex; align-items: center; gap: 8px; }
 .region-title .icon { font-size: 22px; }
-.region-title .count { background: rgba(255,255,255,0.3); padding: 2px 10px; border-radius: 12px; font-size: 13px; font-weight: 400; }
-.region-hebei .region-title { background: linear-gradient(135deg, #e53935, #ef5350); }
-.region-xiongan .region-title { background: linear-gradient(135deg, #8e24aa, #ab47bc); }
-.region-xingtai .region-title { background: linear-gradient(135deg, #f57c00, #fb8c00); }
-.region-handan .region-title { background: linear-gradient(135deg, #1e88e5, #42a5f5); }
-.region-cangzhou .region-title { background: linear-gradient(135deg, #00897b, #26a69a); }
-.region-tianjin .region-title { background: linear-gradient(135deg, #5c6bc0, #7986cb); }
-.region-suzhou .region-title { background: linear-gradient(135deg, #00acc1, #26c6da); }
-.policy-list { background: #fff; border-radius: 0 0 10px 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); overflow: hidden; }
-.policy-card { padding: 20px; border-bottom: 1px solid #f0f0f0; transition: background 0.2s; }
-.policy-card:last-child { border-bottom: none; }
-.policy-card:hover { background: #fafbfc; }
-.policy-card h3 { font-size: 16px; color: #1a1a1a; margin-bottom: 8px; line-height: 1.5; }
-.policy-card .summary { font-size: 14px; color: #666; line-height: 1.7; margin-bottom: 12px; }
-.policy-card .summary strong { color: #e53935; font-weight: 600; }
-.policy-actions { display: flex; gap: 10px; flex-wrap: wrap; }
-.btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 6px; font-size: 13px; font-weight: 500; text-decoration: none; cursor: pointer; border: none; transition: all 0.2s; }
-.btn-original { background: #e3f2fd; color: #1565c0; }
-.btn-original:hover { background: #bbdefb; }
-.btn-share { background: #e8f5e9; color: #2e7d32; }
-.btn-share:hover { background: #c8e6c9; }
-.footer { text-align: center; padding: 24px 16px; color: #999; font-size: 12px; }
-.footer a { color: #1a73e8; text-decoration: none; }
-.toast { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); background: rgba(0,0,0,0.8); color: #fff; padding: 16px 28px; border-radius: 10px; font-size: 15px; z-index: 9999; display: none; text-align: center; max-width: 300px; }
+.policy-card { background: #fff; border-radius: 12px; padding: 20px; margin-bottom: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); transition: box-shadow 0.2s; }
+.policy-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.12); }
+.policy-card h3 { font-size: 17px; color: #1a1a1a; margin-bottom: 10px; line-height: 1.5; }
+.policy-card .summary { font-size: 14px; color: #555; margin-bottom: 14px; line-height: 1.7; }
+.policy-card .summary strong { color: #d32f2f; }
+.policy-card .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.policy-card .tag { background: #e8f0fe; color: #1a73e8; font-size: 12px; padding: 3px 10px; border-radius: 12px; }
+.policy-card .actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.btn { display: inline-flex; align-items: center; gap: 5px; padding: 8px 16px; border-radius: 8px; font-size: 13px; text-decoration: none; cursor: pointer; border: none; transition: all 0.2s; }
+.btn-primary { background: #1a73e8; color: #fff; }
+.btn-primary:hover { background: #1557b0; }
+.btn-share { background: #07c160; color: #fff; }
+.btn-share:hover { background: #06ad56; }
+.footer { text-align: center; padding: 20px; color: #999; font-size: 12px; }
+.toast { position: fixed; top: 20px; left: 50%; transform: translateX(-50%); background: #333; color: #fff; padding: 10px 24px; border-radius: 8px; font-size: 14px; z-index: 9999; display: none; }
+.stats-bar { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 14px; }
+.stat-item { background: rgba(255,255,255,0.15); padding: 6px 16px; border-radius: 20px; font-size: 13px; }
 @media (max-width: 600px) {
   .header h1 { font-size: 22px; }
-  .header .date { font-size: 15px; }
   .policy-card { padding: 16px; }
   .policy-card h3 { font-size: 15px; }
-  .btn { padding: 6px 12px; font-size: 12px; }
+  .stats-bar { gap: 10px; }
+  .stat-item { font-size: 12px; padding: 4px 10px; }
 }
 </style>
 </head>
 <body>
 
 <div class="header">
-  <h1>📋 一站式科技政策日报</h1>
-  <div class="date">2026年12月5日 星期六</div>
-  <div class="stats">
-    <span>📊 共 22 条政策</span>
-    <span>🏛️ 河北 5 条</span>
-    <span>🏗️ 雄安 3 条</span>
-    <span>🏭 邢台 3 条</span>
-    <span>🔧 邯郸 3 条</span>
-    <span>⚓ 沧州 2 条</span>
-    <span>🎡 天津 3 条</span>
-    <span>🏯 苏州 3 条</span>
+  <h1>📊 一站式科技政策日报</h1>
+  <div class="date">2026年12月6日 星期日</div>
+  <div class="subtitle">覆盖河北 · 雄安 · 邢台 · 邯郸 · 沧州 · 天津 · 苏州</div>
+  <div class="stats-bar">
+    <span class="stat-item">河北 5条</span>
+    <span class="stat-item">雄安 3条</span>
+    <span class="stat-item">邢台 3条</span>
+    <span class="stat-item">邯郸 3条</span>
+    <span class="stat-item">沧州 2条</span>
+    <span class="stat-item">天津 3条</span>
+    <span class="stat-item">苏州 3条</span>
+    <span class="stat-item">共 22条</span>
   </div>
 </div>
 
 <div class="container">
 
-<!-- 河北省 -->
-<div class="region-section region-hebei">
-  <div class="region-title"><span class="icon">🏛️</span>河北省 <span class="count">5 条</span></div>
-  <div class="policy-list">
+<!-- ==================== 河北省 ==================== -->
+<div class="region-section">
+  <div class="region-title"><span class="icon">🏛️</span> 河北省</div>
 
-    <div class="policy-card">
-      <h3>河北征集OPC赋能产业集群典型案例（七大方向）</h3>
-      <div class="summary">河北省工信厅发布通知，围绕<strong>OPC+产业集群出海、智改数转网联、研发设计、人工智能、营销贸易、产业大脑、公共服务</strong>七大重点方向征集典型案例，要求已在省内落地实施并取得实际成效，具备可复制推广价值。</div>
-      <div class="policy-actions">
-        <a class="btn btn-original" href="https://gxt.hebei.gov.cn/hbgyhxxht/xwzx32/tzgg83/2026120415025235923/index.html" target="_blank">📄 查看原文</a>
-        <button class="btn btn-share" onclick="shareToWeChat('河北征集OPC赋能产业集群典型案例（七大方向）','https://gxt.hebei.gov.cn/hbgyhxxht/xwzx32/tzgg83/2026120415025235923/index.html')">📱 分享到微信</button>
-      </div>
+  <div class="policy-card">
+    <h3>河北七部门联合印发《河北省制造业企业贷款财政贴息实施方案》</h3>
+    <div class="tags">
+      <span class="tag">财政贴息</span>
+      <span class="tag">制造业</span>
+      <span class="tag">10亿元规模</span>
     </div>
-
-    <div class="policy-card">
-      <h3>河北18条"政策包"支持OPC人才发展</h3>
-      <div class="summary">河北省人社厅、教育厅、财政厅三部门联合印发《支持人工智能OPC人才发展若干措施》，18条措施涵盖：<strong>创业培训补贴最高1200元</strong>、一次性创业补贴、信用免担保人才贷（企业50-1000万/个人50-500万）、<strong>职称绿色通道</strong>等。</div>
-      <div class="policy-actions">
-        <a class="btn btn-original" href="https://hebei.hebnews.cn/2026-12/04/content_9588403.htm" target="_blank">📄 查看原文</a>
-        <button class="btn btn-share" onclick="shareToWeChat('河北18条"政策包"支持OPC人才发展','https://hebei.hebnews.cn/2026-12/04/content_9588403.htm')">📱 分享到微信</button>
-      </div>
+    <div class="summary">
+      河北省工信厅等七部门联合印发方案，对符合条件的制造业企业固定资产贷款给予<strong>1个百分点</strong>财政贴息，省级财政贴息资金总规模<strong>10亿元</strong>。贴息范围为2026年12月1日至2028年12月31日期间新发放的固定资产贷款，用于技术改造、科技研发、技术产业化攻关等。单个项目年度贴息不超过<strong>500万元</strong>，单个企业年度累计不超过<strong>1000万元</strong>。采用"银行申报、部门审核、企业免申即享"方式。
     </div>
-
-    <div class="policy-card">
-      <h3>河北实施"两大行动"因地制宜发展新质生产力</h3>
-      <div class="summary">河北省第十一次党代会提出：<strong>支持雄安新区建设国家人工智能产业创新应用先导区</strong>，打造一批在全国有影响力的OPC社区，发展壮大智能经济新形态。中信戴卡入选领航级智能工厂，河北人工智能计算中心月度算力使用率稳定在95%以上。</div>
-      <div class="policy-actions">
-        <a class="btn btn-original" href="https://he.people.com.cn/n2/2026/1203/c192235-41768325.html" target="_blank">📄 查看原文</a>
-        <button class="btn btn-share" onclick="shareToWeChat('河北实施"两大行动"因地制宜发展新质生产力','https://he.people.com.cn/n2/2026/1203/c192235-41768325.html')">📱 分享到微信</button>
-      </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://gxt.hebei.gov.cn/hbgyhxxht/xwzx32/snxw40/2026120408544595763/index.html" target="_blank">📄 查看原文</a>
+      <button class="btn btn-share" onclick="sharePolicy(this, '河北七部门联合印发制造业企业贷款财政贴息实施方案：1%贴息/总规模10亿元/单项目≤500万/单企业≤1000万')">📤 分享到微信</button>
     </div>
+  </div>
 
-    <div class="policy-card">
-      <h3>人民日报聚焦河北"一人公司"托起青年数字梦想</h3>
-      <div class="summary"><strong>邯郸武安</strong>已建成6个OPC社区，围绕AIGC漫剧、跨境电商等深耕发力；<strong>衡水桃城区</strong>雍乐家OPC社区实现入驻当天工位、网络、水电全配齐。多地以算力支撑、场地保障、资源对接、政策赋能降低创业门槛。</div>
-      <div class="policy-actions">
-        <a class="btn btn-original" href="https://he.people.com.cn/BIG5/n2/2026/1203/c192235-41768344.html" target="_blank">📄 查看原文</a>
-        <button class="btn btn-share" onclick="shareToWeChat('人民日报聚焦河北"一人公司"托起青年数字梦想','https://he.people.com.cn/BIG5/n2/2026/1203/c192235-41768344.html')">📱 分享到微信</button>
-      </div>
+  <div class="policy-card">
+    <h3>河北省工信厅征集OPC赋能产业集群典型案例（七大方向）</h3>
+    <div class="tags">
+      <span class="tag">OPC</span>
+      <span class="tag">产业集群</span>
+      <span class="tag">七大方向</span>
     </div>
-
-    <div class="policy-card">
-      <h3>河北省首个县域FDE中心在成安揭牌</h3>
-      <div class="summary">河北省首家县域<strong>前沿部署工程师(FDE)中心</strong>在邯郸市成安县揭牌，集专业技能培训、官方认证考试、人才孵化输出、产业技术服务四大功能于一体。成安已集聚<strong>182家OPC创业主体</strong>，发放全省首张县级OPC算力券200万元。</div>
-      <div class="policy-actions">
-        <a class="btn btn-original" href="https://news.qq.com/rain/a/20261204A05TRU00" target="_blank">📄 查看原文</a>
-        <button class="btn btn-share" onclick="shareToWeChat('河北省首个县域FDE中心在成安揭牌','https://news.qq.com/rain/a/20261204A05TRU00')">📱 分享到微信</button>
-      </div>
+    <div class="summary">
+      河北省工信厅发布通知，围绕OPC赋能产业集群征集典型案例，聚焦<strong>七大重点方向</strong>：①OPC+产业集群出海（跨境业务全流程）②OPC+智改数转网联（中小企业普惠化数字化改造）③OPC+研发设计（智能化产品设计仿真）④OPC+人工智能（工业AI普惠化落地）⑤OPC+营销贸易（数字化精准获客）⑥OPC+产业大脑（产业链供需匹配）⑦OPC+公共服务（轻量化检验检测/人才培训/法务财税等）。申报主体为河北省内注册登记的OPC、OPC社区运营主体或产业集群内企业。
     </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://gxt.hebei.gov.cn/hbgyhxxht/xwzx32/tzgg83/2026120415025235923/index.html" target="_blank">📄 查看原文</a>
+      <button class="btn btn-share" onclick="sharePolicy(this, '河北省征集OPC赋能产业集群典型案例：七大方向（出海/智改数转/研发设计/AI/营销/产业大脑/公共服务）')">📤 分享到微信</button>
+    </div>
+  </div>
 
+  <div class="policy-card">
+    <h3>河北开展2026年制造业单项冠军企业遴选认定和复核评价</h3>
+    <div class="tags">
+      <span class="tag">单项冠军</span>
+      <span class="tag">制造业</span>
+    </div>
+    <div class="summary">
+      河北省工信厅开展2026年制造业单项冠军企业遴选认定和复核评价工作。企业须于<strong>2027年1月29日前</strong>完成线上填报，各市工信部门于2027年2月3日前上报推荐文件。申报、复核企业需提供专项信用报告，可在河北政务服务网申请。工信部对存在数据造假的企业将取消资格并3年内不得再申请。
+    </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://gxt.hebei.gov.cn/hbgyhxxht/xwzx32/tzgg83/2026120410564458788/index.html" target="_blank">📄 查看原文</a>
+      <button class="btn btn-share" onclick="sharePolicy(this, '河北开展2026年制造业单项冠军企业遴选认定：2027年1月29日前线上填报')">📤 分享到微信</button>
+    </div>
+  </div>
+
+  <div class="policy-card">
+    <h3>河北省产业知识产权运营中心拟认定名单公示（沧州、邯郸入选）</h3>
+    <div class="tags">
+      <span class="tag">知识产权</span>
+      <span class="tag">运营中心</span>
+    </div>
+    <div class="summary">
+      河北省市场监督管理局公示产业知识产权运营中心拟认定和筹建名单。拟认定<strong>10家</strong>，其中沧州高新区管委会（膜/新材料）、邯郸职业技术学院（关键零部件）入选；拟批复筹建<strong>4家</strong>，包括雄安国创中心科技有限公司（新一代信息技术）等。公示期为2026年12月4日至10日。
+    </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://scjg.hebei.gov.cn/info/122658" target="_blank">📄 查看原文</a>
+      <button class="btn btn-share" onclick="sharePolicy(this, '河北省产业知识产权运营中心公示：沧州高新区（膜新材料）、邯郸职业技术学院（关键零部件）入选')">📤 分享到微信</button>
+    </div>
+  </div>
+
+  <div class="policy-card">
+    <h3>河北加快建设"三座城"跑出科技创新加速度</h3>
+    <div class="tags">
+      <span class="tag">燕赵科技城</span>
+      <span class="tag">燕赵医学科学城</span>
+      <span class="tag">燕赵人才城</span>
+    </div>
+    <div class="summary">
+      河北省广大干部群众深入学习贯彻省第十一次党代会精神，加快建设<strong>燕赵科技城、燕赵医学科学城、燕赵人才城</strong>"三座城"。燕赵科技城将吸引"国字号"科研大院大所落地，推进职务科技成果赋权改革；燕赵医学科学城推动"医康防教研产"深度融合；燕赵人才城承载人才引育留用全链条，践行"人才九条"精神。同时深化科技体制机制改革，加强知识产权保护和运用。
+    </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://www.hebei.gov.cn/columns/580d0301-2e0b-4152-9dd1-7d7f4e0f4980/202612/04/d71507f6-3812-4402-9dbc-9f5b2186a714.html" target="_blank">📄 查看原文</a>
+      <button class="btn btn-share" onclick="sharePolicy(this, '河北加快建设三座城：燕赵科技城+医学科学城+人才城，跑出科技创新加速度')">📤 分享到微信</button>
+    </div>
   </div>
 </div>
 
-<!-- 雄安新区 -->
-<div class="region-section region-xiongan">
-  <div class="region-title"><span class="icon">🏗️</span>雄安新区 <span class="count">3 条</span></div>
-  <div class="policy-list">
+<!-- ==================== 雄安新区 ==================== -->
+<div class="region-section">
+  <div class="region-title"><span class="icon">🏗️</span> 雄安新区</div>
 
-    <div class="policy-card">
-      <h3>雄安新区OPC生态场景创新观察：1.5平方米的未来</h3>
-      <div class="summary">全区已布局<strong>25家OPC社区</strong>（认定9家、培育4家、备案12家），开放办公空间超10万平方米，集聚OPC主体超500家。初创OPC享<strong>6个月免费算力和词元</strong>，认定社区一次性支持15万元，每新增一家OPC再奖1万元，年度评价优秀者奖100万元。</div>
-      <div class="policy-actions">
-        <a class="btn btn-original" href="https://www.bjnews.com.cn/detail/1796260163019064.html" target="_blank">📄 查看原文</a>
-        <button class="btn btn-share" onclick="shareToWeChat('雄安新区OPC生态场景创新观察','https://www.bjnews.com.cn/detail/1796260163019064.html')">📱 分享到微信</button>
-      </div>
+  <div class="policy-card">
+    <h3>雄安新区OPC创新孵化社区达25家，入驻OPC超500家</h3>
+    <div class="tags">
+      <span class="tag">OPC社区</span>
+      <span class="tag">25家</span>
+      <span class="tag">算力补贴</span>
     </div>
-
-    <div class="policy-card">
-      <h3>雄安新区：人民之城的幸福刻度</h3>
-      <div class="summary">雄安高新区获批升级为<strong>国家高新区</strong>，雄安综保区全域封关运营，雄安国际空港正式投用。极智嘉、梅卡曼德成功上市，人工智能产业"一院一园一平台一基地"发展格局全面形成。<strong>"雄安一号"卫星在轨运行100余天</strong>，近70家企业沿空天信息产业链聚集。</div>
-      <div class="policy-actions">
-        <a class="btn btn-original" href="https://www.xiongan.gov.cn/20261204/ba5d1b06156449dd87b09752f3aadaf6/c.html" target="_blank">📄 查看原文</a>
-        <button class="btn btn-share" onclick="shareToWeChat('雄安新区：人民之城的幸福刻度','https://www.xiongan.gov.cn/20261204/ba5d1b06156449dd87b09752f3aadaf6/c.html')">📱 分享到微信</button>
-      </div>
+    <div class="summary">
+      截至目前，雄安新区OPC创新孵化社区总数达<strong>25家</strong>，入驻OPC超<strong>500家</strong>，已初步形成"认定—培育—备案"三级梯队。政策支持：①认定孵化社区给予<strong>15万元</strong>一次性资金支持；②"一照多址"政策简化OPC扩张手续；③初创OPC获<strong>6个月免费算力和词元</strong>资源；④长效算力补贴每家每年最高<strong>100万元</strong>。
     </div>
-
-    <div class="policy-card">
-      <h3>雄安"1233"科技创新体系持续完善</h3>
-      <div class="summary">累计实施科技部雄安专项<strong>114项</strong>，连续举办三届雄安未来之城场景汇。京津冀国家技术创新中心雄安中心成立，综合时空网络与装备技术全国重点实验室雄安工作站挂牌，交通大学雄安创新研究院揭牌。累计发放<strong>"雄才卡"超2万张</strong>。</div>
-      <div class="policy-actions">
-        <a class="btn btn-original" href="https://www.xiongan.gov.cn/20261204/ba5d1b06156449dd87b09752f3aadaf6/c.html" target="_blank">📄 查看原文</a>
-        <button class="btn btn-share" onclick="shareToWeChat('雄安"1233"科技创新体系持续完善','https://www.xiongan.gov.cn/20261204/ba5d1b06156449dd87b09752f3aadaf6/c.html')">📱 分享到微信</button>
-      </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://www.xiongan.gov.cn/20261206/8890c507ee724b6a9b3b1f8c564d90f0/c.html" target="_blank">📄 查看原文</a>
+      <button class="btn btn-share" onclick="sharePolicy(this, '雄安OPC创新孵化社区达25家/入驻超500家/认定补15万/6个月免费算力/每年最高100万算力券')">📤 分享到微信</button>
     </div>
+  </div>
 
+  <div class="policy-card">
+    <h3>雄安基金征集文化科技创新股权投资基金管理机构（1.2亿元）</h3>
+    <div class="tags">
+      <span class="tag">股权基金</span>
+      <span class="tag">1.2亿元</span>
+      <span class="tag">文化科技+AI</span>
+    </div>
+    <div class="summary">
+      雄安基金拟发起设立规模<strong>1.2亿元</strong>的雄安文化科技创新股权投资基金，重点投向<strong>文化科技与人工智能产业交叉应用</strong>企业，主要投资种子期、成长期实体经营企业。基金存续期10年（投资期5年+退出期5年），雄安基金出资不超过子基金总规模的30%。管理机构须实缴资本不低于1000万元，至少3名5年以上经验的专职高管。
+    </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkaycth9762690.shtml" target="_blank">📄 查看原文</a>
+      <button class="btn btn-share" onclick="sharePolicy(this, '雄安征集1.2亿元文化科技创新股权投资基金管理机构：投向文化科技+AI交叉应用')">📤 分享到微信</button>
+    </div>
+  </div>
+
+  <div class="policy-card">
+    <h3>雄安新区"1233"科技创新体系持续完善</h3>
+    <div class="tags">
+      <span class="tag">科技创新</span>
+      <span class="tag">1233体系</span>
+      <span class="tag">雄才卡</span>
+    </div>
+    <div class="summary">
+      雄安新区"1233"科技创新体系持续完善，累计实施科技部雄安专项<strong>114项</strong>，连续举办三届雄安未来之城场景汇。京津冀国家技术创新中心雄安中心成立，综合时空网络与装备技术全国重点实验室雄安工作站挂牌，交通大学雄安创新研究院揭牌。人才方面，已引进14名"特岗特薪"高端人才，引进8400余名优秀应届生，累计发放<strong>"雄才卡"超2万张</strong>，"雄才杯"举办60余场，280余个项目注册落地。
+    </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://www.xiongan.gov.cn/20261204/ba5d1b06156449dd87b09752f3aadaf6/c.html" target="_blank">📄 查看原文</a>
+      <button class="btn btn-share" onclick="sharePolicy(this, '雄安1233科技创新体系完善：114项科技部专项/雄才卡超2万张/8400+应届生引进')">📤 分享到微信</button>
+    </div>
   </div>
 </div>
 
-<!-- 邢台市 -->
-<div class="region-section region-xingtai">
-  <div class="region-title"><span class="icon">🏭</span>邢台市 <span class="count">3 条</span></div>
-  <div class="policy-list">
+<!-- ==================== 邢台市 ==================== -->
+<div class="region-section">
+  <div class="region-title"><span class="icon">🔧</span> 邢台市</div>
 
-    <div class="policy-card">
-      <h3>魏县公共实训基地为AI+OPC创业社区育才赋能</h3>
-      <div class="summary">魏县构建<strong>"培训一人、分流一人、成活一人"闭环机制</strong>。青年创业孵化基地提供三年免房租免物业费，思笪特AI+OPC特色创业街区提供免费工位、短期试驻、灵活退出。参训学员可申领算力券、模型券，<strong>最高补贴50%，单户年度最高10万元</strong>。</div>
-      <div class="policy-actions">
-        <a class="btn btn-original" href="https://wei.gov.cn/a/2026/newsshow_58441.html" target="_blank">📄 查看原文</a>
-        <button class="btn btn-share" onclick="shareToWeChat('魏县公共实训基地为AI+OPC创业社区育才赋能','https://wei.gov.cn/a/2026/newsshow_58441.html')">📱 分享到微信</button>
-      </div>
+  <div class="policy-card">
+    <h3>邢台聚力培育"一人公司"创业新生态：OPC公共服务平台启用</h3>
+    <div class="tags">
+      <span class="tag">OPC</span>
+      <span class="tag">公共服务平台</span>
+      <span class="tag">产业大脑</span>
     </div>
-
-    <div class="policy-card">
-      <h3>邢台产业驱动型OPC布局加速</h3>
-      <div class="summary">邢台结合产业发展需求，重点布局建设<strong>产业驱动型OPC</strong>，与44个县域特色产业集群直连对接。太行智算提供算力支撑，襄都区500万"商圈贷"助力OPC发展。</div>
-      <div class="policy-actions">
-        <a class="btn btn-original" href="https://www.hbbill.com/cms/zcwj/zcfg/2c9081e4a2162a1601a23b0580b90192.shtml" target="_blank">📄 查看原文</a>
-        <button class="btn btn-share" onclick="shareToWeChat('邢台产业驱动型OPC布局加速','https://www.hbbill.com/cms/zcwj/zcfg/2c9081e4a2162a1601a23b0580b90192.shtml')">📱 分享到微信</button>
-      </div>
+    <div class="summary">
+      邢台市设立<strong>37个OPC惠企服务专窗</strong>，开通<strong>41条OPC惠企服务电话专线</strong>，实现OPC业务线上"一键办"、线下专窗专人管。近日，<strong>邢台OPC公共服务平台</strong>正式启用，集算力供给、主体管理、政策推送、供需撮合等于一体。正在整合宁晋、临西等县域产业大脑资源，引入因果大模型，加快建设<strong>市级产业大脑平台</strong>，同步谋划搭建市级公共算力平台。
     </div>
-
-    <div class="policy-card">
-      <h3>邢台落实省级OPC人才18条措施</h3>
-      <div class="summary">创业培训补贴最高1200元，人工智能训练师等工种进"急需紧缺"目录补贴上浮10%。信用免担保人才贷企业50-1000万、个人50-500万。<strong>一次性创业补贴+社保补贴+职称绿色通道</strong>。</div>
-      <div class="policy-actions">
-        <a class="btn btn-original" href="https://hebei.hebnews.cn/2026-12/04/content_9588403.htm" target="_blank">📄 查看原文</a>
-        <button class="btn btn-share" onclick="shareToWeChat('邢台落实省级OPC人才18条措施','https://hebei.hebnews.cn/2026-12/04/content_9588403.htm')">📱 分享到微信</button>
-      </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://finance.sina.cn/2026-12-05/detail-inkazrvm5212551.d.html" target="_blank">📄 查看原文</a>
+      <button class="btn btn-share" onclick="sharePolicy(this, '邢台OPC新生态：37个服务专窗/41条专线/OPC公共服务平台启用/市级产业大脑+公共算力平台')">📤 分享到微信</button>
     </div>
+  </div>
 
+  <div class="policy-card">
+    <h3>河北机电职业技术学院德新OPC社区：15家OPC入驻，月用算力50亿token</h3>
+    <div class="tags">
+      <span class="tag">校园OPC</span>
+      <span class="tag">AIGC漫剧</span>
+      <span class="tag">24小时领证</span>
+    </div>
+    <div class="summary">
+      邢台河北机电职业技术学院以德新OPC社区为载体，入驻<strong>15家OPC项目</strong>，聚焦AIGC漫剧制作、AI+3D打印、AI+直播运营等方向，月使用算力约<strong>50亿token</strong>。2026届毕业生刘玉晨创办AI漫剧公司，作品最高点击<strong>1900多万次</strong>。社区实现工位注册<strong>24小时内领取营业执照</strong>。
+    </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://www.hbjd.edu.cn/info/1551/126341.htm" target="_blank">📄 查看原文</a>
+      <button class="btn btn-share" onclick="sharePolicy(this, '邢台德新OPC社区：15家OPC入驻/月用算力50亿token/AI漫剧最高点击1900万/24小时领证')">📤 分享到微信</button>
+    </div>
+  </div>
+
+  <div class="policy-card">
+    <h3>临城县妇联AI赋能巾帼OPC社区：留守妇女"云端接单"</h3>
+    <div class="tags">
+      <span class="tag">巾帼OPC</span>
+      <span class="tag">AI赋能</span>
+      <span class="tag">留守妇女</span>
+    </div>
+    <div class="summary">
+      邢台市临城县妇联抢抓"人工智能+"机遇，构建"技能培训—阵地承载—项目落地—稳定增收"全链条服务模式。已开展<strong>5期AI培训</strong>，培训妇女<strong>500余人次</strong>；落地AI获客营销、智能视频制作两个实体项目，带动<strong>60余名妇女</strong>实现"云端接单"。整合400平方米场地打造巾帼OPC实训就业基地，免费开放实训工位。
+    </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://www.cnwomen.com.cn/2026/12/05/991723672.html" target="_blank">📄 查看原文</a>
+      <button class="btn btn-share" onclick="sharePolicy(this, '临城巾帼OPC：5期AI培训500人次/60余名留守妇女云端接单/400㎡免费实训基地')">📤 分享到微信</button>
+    </div>
   </div>
 </div>
 
-<!-- 邯郸市 -->
-<div class="region-section region-handan">
-  <div class="region-title"><span class="icon">🔧</span>邯郸市 <span class="count">3 条</span></div>
-  <div class="policy-list">
+<!-- ==================== 邯郸市 ==================== -->
+<div class="region-section">
+  <div class="region-title"><span class="icon">🏭</span> 邯郸市</div>
 
-    <div class="policy-card">
-      <h3>邯郸成安：县域育才让AI从"可用"到"好用"</h3>
-      <div class="summary">河北首家县域FDE中心在成安揭牌，构建<strong>"育才、认证、就业、赋能"全链条</strong>。依托中关村发展集团资源，携手腾讯云打造认证体系。学员在本地参加考核获全国通用证书（有效期2年）。已集聚160余家OPC，首张县级算力券200万元。</div>
-      <div class="policy-actions">
-        <a class="btn btn-original" href="https://www.stdaily.com/web/gdxw/2026-12/03/content_624058.html" target="_blank">📄 查看原文</a>
-        <button class="btn btn-share" onclick="shareToWeChat('邯郸成安：县域育才让AI从"可用"到"好用"','https://www.stdaily.com/web/gdxw/2026-12/03/content_624058.html')">📱 分享到微信</button>
-      </div>
+  <div class="policy-card">
+    <h3>邯郸精准服务助力OPC创业者圆梦：849家市场主体，892项场景需求</h3>
+    <div class="tags">
+      <span class="tag">OPC</span>
+      <span class="tag">场景牵引</span>
+      <span class="tag">849家</span>
     </div>
-
-    <div class="policy-card">
-      <h3>武安OPC数字创业社区助力青年创业</h3>
-      <div class="summary">武安市已建成<strong>6个OPC社区</strong>，围绕AIGC漫剧、跨境电商等深耕发力。工位免租，算力费用补贴一半，平台主动对接市场资源。青年创业者依托AI工具快速生成人物形象与场景画面。</div>
-      <div class="policy-actions">
-        <a class="btn btn-original" href="https://he.people.com.cn/BIG5/n2/2026/1203/c192235-41768344.html" target="_blank">📄 查看原文</a>
-        <button class="btn btn-share" onclick="shareToWeChat('武安OPC数字创业社区助力青年创业','https://he.people.com.cn/BIG5/n2/2026/1203/c192235-41768344.html')">📱 分享到微信</button>
-      </div>
+    <div class="summary">
+      截至11月底，邯郸已筛选<strong>849家</strong>兼具自主营收、算力消费双重特征的市场主体，累计发布应用场景需求<strong>892项</strong>，促成签约<strong>118笔</strong>，合同金额<strong>306.69万元</strong>。当地探索形成以产业需求牵引创业、以实际经营检验成效的OPC发展路径，持续放宽市场准入门槛。邯郸市发改委坚持场景牵引，开放各类应用场景，做好供需精准对接。
     </div>
-
-    <div class="policy-card">
-      <h3>邯郸学习贯彻省党代会精神：深化OPC赋能制造业</h3>
-      <div class="summary">邯郸市工信局表示将<strong>深化人工智能OPC赋能制造业行动</strong>，推进中小企业数字化转型城市试点建设。推动现代钢铁、绿色化工、高端装备制造等九大主导产业迭代提质，提速"飞地经济"产业园建设。</div>
-      <div class="policy-actions">
-        <a class="btn btn-original" href="https://www.handannews.com.cn/news/content/2026-12/03/content_20338822.html" target="_blank">📄 查看原文</a>
-        <button class="btn btn-share" onclick="shareToWeChat('邯郸学习贯彻省党代会精神：深化OPC赋能制造业','https://www.handannews.com.cn/news/content/2026-12/03/content_20338822.html')">📱 分享到微信</button>
-      </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://society.people.com.cn/n1/2026/1206/c1008-40846401.html" target="_blank">📄 查看原文</a>
+      <button class="btn btn-share" onclick="sharePolicy(this, '邯郸OPC精准服务：849家市场主体/892项场景需求/118笔签约306.69万元')">📤 分享到微信</button>
     </div>
+  </div>
 
+  <div class="policy-card">
+    <h3>峰峰矿区OPC数字创业社区：3处社区入驻33家，动态订单池助力创业</h3>
+    <div class="tags">
+      <span class="tag">OPC社区</span>
+      <span class="tag">动态订单池</span>
+      <span class="tag">全程帮办</span>
+    </div>
+    <div class="summary">
+      邯郸峰峰矿区已建成七厂、聚创园、创客<strong>3处OPC数字创业社区</strong>，累计入驻经营主体<strong>33家</strong>。社区提供免费共享办公、企业注册全程帮办、电商运营专人"陪跑"指导等。亮点是平台搭建<strong>"动态订单池"</strong>，常态化归集政务、文旅、企业数字化转型需求，持续释放项目订单。创业者入驻次日即办结全部手续，收入比创业前提高50%。
+    </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://society.people.com.cn/n1/2026/1206/c1008-40846401.html" target="_blank">📄 查看原文</a>
+      <button class="btn btn-share" onclick="sharePolicy(this, '峰峰矿区3处OPC社区入驻33家/动态订单池/免费办公+全程帮办/次日办结入驻')">📤 分享到微信</button>
+    </div>
+  </div>
+
+  <div class="policy-card">
+    <h3>武安OPC数字创业社区：6个社区，AIGC漫剧+跨境电商</h3>
+    <div class="tags">
+      <span class="tag">武安</span>
+      <span class="tag">OPC社区</span>
+      <span class="tag">算力补贴50%</span>
+    </div>
+    <div class="summary">
+      邯郸武安市已建成<strong>6个OPC社区</strong>，围绕AIGC漫剧、跨境电商等深耕发力。青年创业者享受<strong>工位免租、算力费用补贴50%</strong>，平台主动对接市场资源。武安OPC数字创业社区已成为当地青年投身AI创业的重要载体。
+    </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://czt.hebei.gov.cn/xwdt/zhxw/202612/t20261204_2463448.html" target="_blank">📄 查看原文</a>
+      <button class="btn btn-share" onclick="sharePolicy(this, '武安6个OPC社区/AIGC漫剧+跨境电商/工位免租/算力补贴50%')">📤 分享到微信</button>
+    </div>
   </div>
 </div>
 
-<!-- 沧州市 -->
-<div class="region-section region-cangzhou">
-  <div class="region-title"><span class="icon">⚓</span>沧州市 <span class="count">2 条</span></div>
-  <div class="policy-list">
+<!-- ==================== 沧州市 ==================== -->
+<div class="region-section">
+  <div class="region-title"><span class="icon">🌊</span> 沧州市</div>
 
-    <div class="policy-card">
-      <h3>沧州征集"智改数转网联 人工智能+制造"专项行动意见</h3>
-      <div class="summary">建立市级数字化转型服务商资源池和"小快轻准"产品库，推荐符合条件的OPC进入省级资源池。鼓励有条件的县市区、产业大脑建设OPC社区。<strong>资金总预算500万元</strong>，从制造业新型技术改造城市试点中央奖补资金中解决。</div>
-      <div class="policy-actions">
-        <a class="btn btn-original" href="https://news.0haochuangkou.com/article-5-67288.html" target="_blank">📄 查看原文</a>
-        <button class="btn btn-share" onclick="shareToWeChat('沧州征集"智改数转网联 人工智能+制造"专项行动意见','https://news.0haochuangkou.com/article-5-67288.html')">📱 分享到微信</button>
-      </div>
+  <div class="policy-card">
+    <h3>吴桥县打造OPC一站式服务体系，培育数字创业新生态</h3>
+    <div class="tags">
+      <span class="tag">吴桥</span>
+      <span class="tag">OPC培育</span>
+      <span class="tag">营商环境</span>
     </div>
-
-    <div class="policy-card">
-      <h3>沧州落实省级OPC政策"产业出题OPC答卷"新模式</h3>
-      <div class="summary">沧州积极落实河北省OPC创新发展若干措施，推动OPC与本地特色产业对接。建立<strong>"AI特派员"制度</strong>，向各县市区和重点产业集群派驻工业智能服务专员，培养复合型人才。</div>
-      <div class="policy-actions">
-        <a class="btn btn-original" href="https://www.hbbill.com/cms/zcwj/zcfg/2c9081e4a2162a1601a23b0580b90192.shtml" target="_blank">📄 查看原文</a>
-        <button class="btn btn-share" onclick="shareToWeChat('沧州落实省级OPC政策"产业出题OPC答卷"新模式','https://www.hbbill.com/cms/zcwj/zcfg/2c9081e4a2162a1601a23b0580b90192.shtml')">📱 分享到微信</button>
-      </div>
+    <div class="summary">
+      沧州市吴桥县数据和政务服务局围绕OPC培育，打造<strong>服务专区</strong>，搭建线上线下联动、全周期跟进的<strong>一站式服务体系</strong>，把政策辅导、帮办预审、诉求处置、成长赋能贯穿培育全过程。同时推行并联审批、一窗集成办理，今年已落地<strong>55个"一件事"集成办理场景</strong>，办结相关事项2667件。
     </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://www.he.news.cn/20261205/c440b079d0e340b5b9afcaa8aeb4a175/c.html" target="_blank">📄 查看原文</a>
+      <button class="btn btn-share" onclick="sharePolicy(this, '吴桥OPC一站式服务：线上线下全周期培育/55个一件事场景/办结2667件')">📤 分享到微信</button>
+    </div>
+  </div>
 
+  <div class="policy-card">
+    <h3>沧州贯彻省党代会精神：聚焦绿色化工强链+鑫海化工大模型迭代</h3>
+    <div class="tags">
+      <span class="tag">绿色化工</span>
+      <span class="tag">化工大模型</span>
+      <span class="tag">智改数转</span>
+    </div>
+    <div class="summary">
+      沧州市工信局聚焦做强<strong>绿色化工主导产业</strong>，依托链主企业牵引产业转型升级，推动基础化工向高端新材料迭代升级。渤海新区黄骅市数据和政务服务局迭代升级<strong>鑫海化工大模型</strong>等数字应用，巩固拓展"双盲"评审、信用代证、跨域通办改革成效，以"高效办成一件事"国家级标准化试点为总抓手，精准服务沿海高质量发展。
+    </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://finance.sina.cn/2026-12-04/detail-inkayqim5109026.d.html" target="_blank">📄 查看原文</a>
+      <button class="btn btn-share" onclick="sharePolicy(this, '沧州聚焦绿色化工强链/鑫海化工大模型迭代升级/高效办成一件事国家级标准化试点')">📤 分享到微信</button>
+    </div>
   </div>
 </div>
 
-<!-- 天津市 -->
-<div class="region-section region-tianjin">
-  <div class="region-title"><span class="icon">🎡</span>天津市 <span class="count">3 条</span></div>
-  <div class="policy-list">
+<!-- ==================== 天津市 ==================== -->
+<div class="region-section">
+  <div class="region-title"><span class="icon">🏙️</span> 天津市</div>
 
-    <div class="policy-card">
-      <h3>天津经开区：雨林空间-启元AI社区启动运营</h3>
-      <div class="summary">滨海—中关村协同创新示范基地内，构建<strong>"线下实体社区+线上服务平台"双轮驱动格局</strong>。整合共享工位、算力节点、路演空间、政策窗口，为OPC提供从注册落地到订单对接的全场景支撑。配套AIAP统一AI生产力接入层，秒级算力申请绿色通道。</div>
-      <div class="policy-actions">
-        <a class="btn btn-original" href="https://dy.163.com/article/LD9OHUQQ05346GQI.html" target="_blank">📄 查看原文</a>
-        <button class="btn btn-share" onclick="shareToWeChat('天津经开区：雨林空间-启元AI社区启动运营','https://dy.163.com/article/LD9OHUQQ05346GQI.html')">📱 分享到微信</button>
-      </div>
+  <div class="policy-card">
+    <h3>天津经开区雨林空间-启元AI社区启动：线下社区+线上平台双轮驱动</h3>
+    <div class="tags">
+      <span class="tag">启元AI社区</span>
+      <span class="tag">AIAP</span>
+      <span class="tag">算力券</span>
     </div>
-
-    <div class="policy-card">
-      <h3>天津滨海高新区OVU创客星OPC创新社区</h3>
-      <div class="summary">2300平方米空间内50多家一人公司入驻，每月几百元租金。<strong>20%项目由社区内邻居企业合作完成</strong>，形成"1+1>2"协作效应。提供工商注册、财税服务、知识产权等一站式服务。市区两级政策：场地优惠、创业券、算力补贴、订单对接。</div>
-      <div class="policy-actions">
-        <a class="btn btn-original" href="https://news.qq.com/rain/a/20261204A06H3500" target="_blank">📄 查看原文</a>
-        <button class="btn btn-share" onclick="shareToWeChat('天津滨海高新区OVU创客星OPC创新社区','https://news.qq.com/rain/a/20261204A06H3500')">📱 分享到微信</button>
-      </div>
+    <div class="summary">
+      位于滨海—中关村协同创新示范基地的<strong>雨林空间-启元AI社区</strong>正式启动运营，构建"线下实体社区+线上服务平台"双轮驱动格局。社区围绕<strong>六大核心能力</strong>构建服务体系，以<strong>AIAP（统一AI生产力接入层）</strong>为核心，提供统一模型接入、Token计量核算与Agent工作流工具箱，配套<strong>秒级算力申请绿色通道</strong>。滨海—中关村科技园累计入驻企业超300家，聚焦智能科技、生命大健康等方向。
     </div>
-
-    <div class="policy-card">
-      <h3>天津智慧城市建设"十五五"规划发布</h3>
-      <div class="summary"><strong>"1183"总体架构</strong>：到2030年重点企业智能监测全覆盖，高频政务服务事项"津心办"应接尽接，检验检查结果共享，重点排污单位监测网络联网率90%。加强政务大模型和智能体数据管控，强化数据分类分级管理。</div>
-      <div class="policy-actions">
-        <a class="btn btn-original" href="https://baike.baidu.com/item/%E5%A4%A9%E6%B4%A5%E5%B8%82%E6%99%BA%E6%85%A7%E5%9F%8E%E5%B8%82%E5%BB%BA%E8%AE%BE%E2%80%9C%E5%8D%81%E4%BA%94%E4%BA%94%E2%80%9D%E8%A7%84%E5%88%92/69742717" target="_blank">📄 查看原文</a>
-        <button class="btn btn-share" onclick="shareToWeChat('天津智慧城市建设"十五五"规划发布','https://baike.baidu.com/item/%E5%A4%A9%E6%B4%A5%E5%B8%82%E6%99%BA%E6%85%A7%E5%9F%8E%E5%B8%82%E5%BB%BA%E8%AE%BE%E2%80%9C%E5%8D%81%E4%BA%94%E4%BA%94%E2%80%9D%E8%A7%84%E5%88%92/69742717')">📱 分享到微信</button>
-      </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://dy.163.com/article/LD9OHUQQ05346GQI.html" target="_blank">📄 查看原文</a>
+      <button class="btn btn-share" onclick="sharePolicy(this, '天津启元AI社区启动：线下+线上双轮驱动/AIAP统一AI接入层/秒级算力申请')">📤 分享到微信</button>
     </div>
+  </div>
 
+  <div class="policy-card">
+    <h3>新华社报道天津滨海高新区OVU创客星OPC社区：邻居帮着"找客户"</h3>
+    <div class="tags">
+      <span class="tag">OVU创客星</span>
+      <span class="tag">OPC社区</span>
+      <span class="tag">20%合作</span>
+    </div>
+    <div class="summary">
+      新华社报道天津滨海高新区OVU创客星·OPC创新社区，<strong>2300平方米</strong>空间内<strong>50多家</strong>一人公司入驻。每月几百元租金，创业者可心无旁骛做业务。约<strong>20%的项目</strong>是来了社区后和邻居企业合作完成的。社区提供工商注册、财税服务、知识产权等一站式服务。天津市、区两级正通过场地优惠、创业券、算力补贴、对接订单等服务助力OPC成长。
+    </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://news.qq.com/rain/a/20261204A06H3500" target="_blank">📄 查看原文</a>
+      <button class="btn btn-share" onclick="sharePolicy(this, '新华社报道天津OVU创客星OPC：2300㎡/50+家OPC/20%项目邻居合作完成')">📤 分享到微信</button>
+    </div>
+  </div>
+
+  <div class="policy-card">
+    <h3>天津滨海新区生物医药领域国家级数据标注先行先试工作启动</h3>
+    <div class="tags">
+      <span class="tag">数据标注</span>
+      <span class="tag">生物医药</span>
+      <span class="tag">国家级</span>
+    </div>
+    <div class="summary">
+      全国生物医药领域数据标注先行先试工作在天津滨海新区正式启动。先进计算与关键软件（信创）海河实验室、国家超级计算天津中心、天津药物研究院、中科院天津工业生物所、细胞生态海河实验室等<strong>6家重点依托单位</strong>，以及近30家重点科研院所、龙头企业参会。
+    </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://mp.weixin.qq.com/s?__biz=MzA3ODQwNjY3OQ==&mid=2650727745&idx=1&sn=86ee145ae7b92f1bb13b1641bc7717de&chksm=86c29a5325e454f3b2e9385cc766d91b30056857d253d189663ce18980af8dfe55a6ad89d5ba#rd" target="_blank">📄 查看原文</a>
+      <button class="btn btn-share" onclick="sharePolicy(this, '天津启动生物医药领域国家级数据标注先行先试：6家重点单位+近30家科研院所')">📤 分享到微信</button>
+    </div>
   </div>
 </div>
 
-<!-- 苏州市 -->
-<div class="region-section region-suzhou">
-  <div class="region-title"><span class="icon">🏯</span>苏州市 <span class="count">3 条</span></div>
-  <div class="policy-list">
+<!-- ==================== 苏州 ==================== -->
+<div class="region-section">
+  <div class="region-title"><span class="icon">🌸</span> 苏州市</div>
 
-    <div class="policy-card">
-      <h3>苏州2026年度词元券申报工作启动</h3>
-      <div class="summary">购买词元(Token)服务费用达1万元(含)以上的企业、高校院所、OPC等可申报。按实际支付费用<strong>30%补贴，单个主体最高500万元</strong>。费用认定期间2026年7月1日-11月30日，<strong>12月8-10日网上申报</strong>。</div>
-      <div class="policy-actions">
-        <a class="btn btn-original" href="https://fg.suzhou.gov.cn/szfgw/ggl/202612/db16c75cf6b344eb868cc7fc2d3748eb.shtml" target="_blank">📄 查看原文</a>
-        <button class="btn btn-share" onclick="shareToWeChat('苏州2026年度词元券申报工作启动','https://fg.suzhou.gov.cn/szfgw/ggl/202612/db16c75cf6b344eb868cc7fc2d3748eb.shtml')">📱 分享到微信</button>
-      </div>
+  <div class="policy-card">
+    <h3>苏州工业园区领军启航计划AI+产业专场：当好科创企业"陪跑人"</h3>
+    <div class="tags">
+      <span class="tag">领军启航</span>
+      <span class="tag">AI+产业</span>
+      <span class="tag">1900+AI企业</span>
     </div>
-
-    <div class="policy-card">
-      <h3>苏州工业园区发布AI应用场景案例汇编</h3>
-      <div class="summary">覆盖工业智能制造、具身智能机器人、企业数字化智能体、生物医药、民生教育、算力与数字基建等赛道。国科数据OPC社区线上平台整合大模型调用、AI工具与GPU算力，为OPC提供<strong>一站式AI应用与弹性算网平台</strong>。</div>
-      <div class="policy-actions">
-        <a class="btn btn-original" href="https://www.sipac.gov.cn/szgyyq/jsdt/202612/783dd73ec9944f49ae622177f74c8052.shtml" target="_blank">📄 查看原文</a>
-        <button class="btn btn-share" onclick="shareToWeChat('苏州工业园区发布AI应用场景案例汇编','https://www.sipac.gov.cn/szgyyq/jsdt/202612/783dd73ec9944f49ae622177f74c8052.shtml')">📱 分享到微信</button>
-      </div>
+    <div class="summary">
+      苏州工业园区第三届领军启航计划AI+产业专场实训营启动，30余家领军人才企业参加。园区已集聚人工智能相关企业超<strong>1900家</strong>，产业规模突破<strong>1200亿元</strong>，获批建设国家新一代人工智能创新发展试验区核心区，打造江苏省首个大模型创新生态社区"模术空间"。自2007年实施金鸡湖科技领军人才创新创业工程以来，累计引育科技领军人才超<strong>3200人</strong>。
     </div>
-
-    <div class="policy-card">
-      <h3>苏州吴江：全国首创OPC生态服务链数据保险</h3>
-      <div class="summary">针对OPC"起步资金少、数据密度高、维权手段少"痛点，保险覆盖<strong>数据确权、登记、保护、转化全过程</strong>。吴江智能机器人训练中心年产数据能力超200万条，累计登记高质量数据集12项，交易总额超135万元。</div>
-      <div class="policy-actions">
-        <a class="btn btn-original" href="https://k.sina.com.cn/article_5675440730_152485a5a020029kwa.html?kdurlshow=1" target="_blank">📄 查看原文</a>
-        <button class="btn btn-share" onclick="shareToWeChat('苏州吴江：全国首创OPC生态服务链数据保险','https://k.sina.com.cn/article_5675440730_152485a5a020029kwa.html?kdurlshow=1')">📱 分享到微信</button>
-      </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://www.sipac.gov.cn/szgyyq/jsdt/202612/718fd450751a4640a8906975638d8db1.shtml" target="_blank">📄 查看原文</a>
+      <button class="btn btn-share" onclick="sharePolicy(this, '苏州工业园区领军启航AI+产业：1900+AI企业/产业规模1200亿/3200+领军人才')">📤 分享到微信</button>
     </div>
+  </div>
 
+  <div class="policy-card">
+    <h3>苏州"银龄18"串起智慧康养生态：AI康养项目最高200万算力券</h3>
+    <div class="tags">
+      <span class="tag">智慧康养</span>
+      <span class="tag">算力券</span>
+      <span class="tag">10亿基金</span>
+    </div>
+    <div class="summary">
+      苏州围绕智慧康养建立市政府牵头、<strong>27个部门协同</strong>的高质量发展工作机制，设立总规模<strong>10亿元</strong>市级康养产业基金。全市已建成<strong>64家智慧养老院</strong>、2232个日间照料中心。对AI康养科技项目给予最高<strong>200万元算力券补贴</strong>，7家企业入选工信部养老机器人试点。组建注册资本<strong>20亿元</strong>的苏州康养集团。"银龄18"品牌自2025年4月启动以来，吸引超千家企业参与生态对接。
+    </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://www.suzhou.gov.cn/szsrmzf/szyw/202612/63b00bc4ea8449c685986765930fb510.shtml" target="_blank">📄 查看原文</a>
+      <button class="btn btn-share" onclick="sharePolicy(this, '苏州智慧康养：10亿基金/64家智慧养老院/AI康养最高200万算力券/20亿康养集团')">📤 分享到微信</button>
+    </div>
+  </div>
+
+  <div class="policy-card">
+    <h3>江苏AIGC产业发展"八个一"重磅发布：50亿基金+10个集聚区+47家词元工厂</h3>
+    <div class="tags">
+      <span class="tag">AIGC</span>
+      <span class="tag">50亿基金</span>
+      <span class="tag">苏州集聚区</span>
+    </div>
+    <div class="summary">
+      江苏省六部门联合印发《推动人工智能创意产业发展若干措施》，同步发布AIGC产业发展"八个一"：①一系列推进措施（十项举措）②一只<strong>AIGC紫金基金（总规模50亿/首期20亿）</strong>——全国首只AIGC产业基金③一批产业集聚区（<strong>10个</strong>，含苏州）④一批重点实验室（10个）⑤一系列数据集（18项）⑥一系列AIGC模型工具（20项）⑦一批词元工厂（<strong>47家</strong>已建成）⑧一批AIGC培训中心（20家）。
+    </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://news.qq.com/rain/a/20261205A0CUTP00" target="_blank">📄 查看原文</a>
+      <button class="btn btn-share" onclick="sharePolicy(this, '江苏AIGC八个一：50亿紫金基金/10个集聚区含苏州/47家词元工厂/20项模型工具')">📤 分享到微信</button>
+    </div>
   </div>
 </div>
 
 </div>
 
 <div class="footer">
-  <p>一站式科技政策日报 | 每日自动整理更新</p>
-  <p>数据来源：河北省科技厅、雄安新区官网、邢台市政府、邯郸市科技局、沧州市政府、天津市科技局、苏州市政府</p>
-  <p>由 WorkBuddy AI 自动生成 | <a href="https://zhengwei6983.github.io/daily-report/">在线查看</a></p>
+  <p>一站式科技政策日报 | 每日自动更新 | 数据来源：各地政府官网及权威媒体</p>
+  <p>Generated by 小迪 🐼 | 2026-12-06</p>
 </div>
 
 <div class="toast" id="toast"></div>
 
 <script>
-function shareToWeChat(title, url) {
-  var shareText = '【科技政策日报】' + title + '\n' + url;
+function showToast(msg) {
+  var t = document.getElementById('toast');
+  t.textContent = msg;
+  t.style.display = 'block';
+  setTimeout(function(){ t.style.display = 'none'; }, 2000);
+}
+
+function sharePolicy(btn, text) {
+  var card = btn.closest('.policy-card');
+  var title = card.querySelector('h3').textContent;
+  var url = window.location.href;
+  
+  if (navigator.share) {
+    navigator.share({
+      title: '科技政策日报 | ' + title,
+      text: text,
+      url: url
+    }).catch(function(){});
+    return;
+  }
+  
+  var shareText = '【科技政策日报】' + title + '\n' + text + '\n' + url;
+  
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(shareText).then(function() {
-      showToast('✅ 已复制到剪贴板，快去微信粘贴分享吧！');
+      showToast('✅ 已复制到剪贴板，请粘贴到微信分享');
     }).catch(function() {
       fallbackCopy(shareText);
     });
@@ -345,26 +489,21 @@ function shareToWeChat(title, url) {
     fallbackCopy(shareText);
   }
 }
+
 function fallbackCopy(text) {
-  var textarea = document.createElement('textarea');
-  textarea.value = text;
-  textarea.style.position = 'fixed';
-  textarea.style.opacity = '0';
-  document.body.appendChild(textarea);
-  textarea.select();
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.left = '-9999px';
+  document.body.appendChild(ta);
+  ta.select();
   try {
     document.execCommand('copy');
-    showToast('✅ 已复制到剪贴板，快去微信粘贴分享吧！');
-  } catch (e) {
+    showToast('✅ 已复制到剪贴板，请粘贴到微信分享');
+  } catch(e) {
     showToast('❌ 复制失败，请手动复制');
   }
-  document.body.removeChild(textarea);
-}
-function showToast(msg) {
-  var toast = document.getElementById('toast');
-  toast.textContent = msg;
-  toast.style.display = 'block';
-  setTimeout(function() { toast.style.display = 'none'; }, 2500);
+  document.body.removeChild(ta);
 }
 </script>
 
